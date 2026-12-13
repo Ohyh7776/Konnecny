@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Photo placeholder">
+  <rect width="1200" height="750" fill="#EDF2EE"/>
+  <g fill="none" stroke="#0F3D2E" stroke-opacity="0.18" stroke-width="3">
+    <rect x="1.5" y="1.5" width="1197" height="747"/>
+    <circle cx="600" cy="340" r="120"/>
+    <path d="M520 400 L585 320 L640 390 L690 345 L760 400 Z" stroke-linejoin="miter"/>
+    <circle cx="560" cy="285" r="16"/>
+  </g>
+  <text x="600" y="520" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="34" letter-spacing="14" fill="#0F3D2E" fill-opacity="0.55">KONNEC</text>
+  <text x="600" y="562" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" letter-spacing="6" fill="#54665D" fill-opacity="0.75">PHOTO PLACEHOLDER</text>
+</svg>

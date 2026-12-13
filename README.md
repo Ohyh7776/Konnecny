@@ -8,6 +8,11 @@ Static site, served by GitHub Pages from the repository root (`main` branch).
 | File | What it is |
 | --- | --- |
 | `index.html` | The single page — six sections (Home · About · Real Estate · Discover · Journal · Contact), KO/EN toggle |
+| `blog.html` | Blog list — four categories (맛집 · 10대와 갈 곳 · 쇼핑 · 새로 생긴 곳), filter buttons, card grid |
+| `blog/` | Blog posts. `2026-12-22-manhattan-first-day.html` is the post template; `README.md` explains how to add photos and posts |
+| `blog/blog.css` | Stylesheet shared by the blog pages (same tokens as `index.html`) |
+| `images/` | Blog photos, plus `placeholder.svg` shown until a photo is added |
+| `sitemap.xml`, `robots.txt` | Search engine basics |
 | `konnec-logo.png` | Wordmark |
 | `zoe-profile.jpg` | Portrait for the About section |
 | `favicon.svg`, `favicon-32.png`, `favicon-192.png`, `apple-touch-icon.png` | Icons |
