@@ -599,7 +599,8 @@ figcaption .ph-n { font-family: var(--font-label); letter-spacing: 0.12em; color
   .cards { grid-template-columns: 1fr 1fr; gap: 14px; }
   .art-title { font-size: 36px; }
   .art-meta { grid-template-columns: 1fr 1fr; column-gap: 24px; }
-  .art-meta > div:nth-last-child(2) { border-bottom: 0; }
+  .art-meta > div:nth-child(3),
+  .art-meta > div:nth-child(4) { border-bottom: 0; }
 }
 
 @media (min-width: 900px) {
