@@ -1027,6 +1027,48 @@
   .dock .btn { flex: 1; justify-content: space-between; padding: 11px 16px; }
   .dock .btn.ghost { flex: none; justify-content: center; }
 
+  /* ── press / 광고 내역 ─────────────────────────────── */
+  .press-lead {
+    font-size: 15.5px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    line-height: 1.5;
+    color: var(--ink);
+    margin: 0 0 8px;
+  }
+  .press-lead::before {
+    content: "";
+    display: inline-block;
+    width: 18px;
+    height: 2px;
+    margin-right: 9px;
+    vertical-align: middle;
+    background: var(--accent);
+  }
+  .ads-grid { display: grid; grid-template-columns: 1fr; gap: 11px; margin-top: 16px; }
+  .ad-card {
+    margin: 0;
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+    background: var(--card);
+    overflow: hidden;
+  }
+  .ad-card img { display: block; width: 100%; height: auto; }
+  .ad-card figcaption {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 8px 11px;
+    border-top: 1px solid var(--line-soft);
+    font-family: var(--font-label);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+  }
+  .ad-card .ad-date { color: var(--ink); font-weight: 600; }
+  .press-note { margin-top: 12px; font-size: 11.5px; color: var(--muted); line-height: 1.6; }
+
   /* ── wide ──────────────────────────────────────────── */
   @media (min-width: 640px) {
     :root { --pad: 32px; }
@@ -1035,6 +1077,7 @@
     .dir-label { font-size: 28px; }
     .dir-ko { font-size: 13px; flex: none; width: 44%; }
     .cards { grid-template-columns: 1fr 1fr; }
+    .ads-grid { grid-template-columns: 1fr 1fr; gap: 13px; }
     .choices { grid-template-columns: 1fr 1fr; }
     .steps { grid-template-columns: 1fr 1fr; column-gap: 26px; }
     .contact-cta { flex-direction: row; align-items: center; }
@@ -1072,6 +1115,7 @@
     .steps li { grid-template-columns: 1fr; border-top: 2px solid var(--ink); padding: 12px 0 0; }
     .steps .s-num { grid-row: auto; margin-bottom: 4px; }
     .cards { grid-template-columns: repeat(3, 1fr); }
+    .ads-grid { grid-template-columns: repeat(3, 1fr); gap: 14px; }
     .about { grid-template-columns: 250px minmax(0, 1fr); gap: 36px; }
     .about-cv { grid-column: 2; }
     .dock-tag { display: block; }
@@ -1158,6 +1202,7 @@
       <a href="#about" data-en="About">About</a>
       <a href="#realestate" data-en="Real Estate">Real Estate</a>
       <a href="#discover" data-en="Discover">Discover</a>
+      <a href="#press" data-en="Press">광고 내역</a>
       <a href="#journal" data-en="Journal">Journal</a>
       <a href="blog.html" data-en="Blog">블로그</a>
       <a href="#contact" data-en="Contact">Contact</a>
@@ -1199,6 +1244,12 @@
           <span class="dir-n">02</span>
           <span class="dir-label">About</span>
           <span class="dir-ko" data-en="Who you are working with">대표 소개</span>
+          <span class="dir-arw">↗</span>
+        </a>
+        <a class="dir-row" href="#press">
+          <span class="dir-n">02.1</span>
+          <span class="dir-label">Press</span>
+          <span class="dir-ko" data-en="Newspaper ads, 2019–2021">신문 광고 내역 · 2019–2021</span>
           <span class="dir-arw">↗</span>
         </a>
         <a class="dir-row" href="#realestate">
@@ -1355,6 +1406,52 @@
           <div class="cv-item"><span class="yr">—</span><span data-en="Korean &amp; English · based on Long Island, New York">한국어·영어 · 뉴욕 롱아일랜드 거주</span></div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- ═══ PRESS / 광고 내역 ═════════════════════════ -->
+  <section class="sec" id="press">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-head-top">
+          <span class="sec-kicker">Press / 광고 내역</span>
+          <a class="to-top" href="#home" data-en="Index ↑">Index ↑</a>
+        </div>
+        <h2 class="sec-title" data-en="Newspaper ads, 2019–2021<small>Korean daily papers · Newstar Realty years</small>">신문 광고 내역<small data-en="Korean daily papers · Newstar Realty years">한인 일간지 · 뉴스타부동산 시절</small></h2>
+        <p class="press-lead" id="press-lead" data-en="Store sales are a line of work I have put my name on in the Korean community for more than five years.">가게 매매는 한인 커뮤니티에서 5년 넘게 이름을 걸고 해온 일입니다.</p>
+        <p class="sec-sub" data-en="Only my own panel, cut out of the full-page ads that ran in Korean daily papers between 2019 and 2021. Every one of them ran while I was with Newstar Realty (2019–2022); I am with Promise Realty LLC now.">
+          2019년부터 2021년까지 한인 일간지 전면 광고에 실린 제 칸만 잘라 모았습니다.
+          아래 광고는 모두 뉴스타부동산 소속 시절(2019~2022)에 게재한 것이고, 현재 소속은 Promise Realty LLC입니다.
+        </p>
+      </div>
+
+      <div class="ads-grid">
+        <figure class="ad-card">
+          <img src="assets/ads/2019-02-11-newstar-ad.jpg" alt="2019년 2월 11일 한인 일간지 전면 광고에서 잘라낸 조이 오 칸" loading="lazy">
+          <figcaption><span class="ad-date">2019-02-11</span><span data-en="Korean daily">한인 일간지</span></figcaption>
+        </figure>
+        <figure class="ad-card">
+          <img src="assets/ads/2019-11-06-newstar-ad.jpg" alt="2019년 11월 6일 한인 일간지 전면 광고에서 잘라낸 조이 오 칸" loading="lazy">
+          <figcaption><span class="ad-date">2019-11-06</span><span data-en="Korean daily">한인 일간지</span></figcaption>
+        </figure>
+        <figure class="ad-card">
+          <img src="assets/ads/2020-01-08-newstar-ad.jpg" alt="2020년 1월 8일 한인 일간지 전면 광고에서 잘라낸 조이 오 칸" loading="lazy">
+          <figcaption><span class="ad-date">2020-01-08</span><span data-en="Korean daily">한인 일간지</span></figcaption>
+        </figure>
+        <figure class="ad-card">
+          <img src="assets/ads/2020-03-11-newstar-ad.jpg" alt="2020년 3월 11일 한인 일간지 전면 광고에서 잘라낸 조이 오 칸" loading="lazy">
+          <figcaption><span class="ad-date">2020-03-11</span><span data-en="Korean daily">한인 일간지</span></figcaption>
+        </figure>
+        <figure class="ad-card">
+          <img src="assets/ads/2021-03-31-newstar-ad.jpg" alt="2021년 3월 31일 한인 일간지 전면 광고에서 잘라낸 조이 오 칸" loading="lazy">
+          <figcaption><span class="ad-date">2021-03-31</span><span data-en="Korean daily">한인 일간지</span></figcaption>
+        </figure>
+      </div>
+
+      <p class="press-note" data-en="Each image is only my own panel, cut from the full-page newspaper ad of that date; listings, prices and other agents' information were left out. I am a New York Licensed Real Estate Salesperson (Lic. #10401324902) affiliated with Promise Realty LLC.">
+        이미지는 해당 날짜 신문 전면 광고에서 제 칸만 잘라낸 것이며, 매물·가격과 다른 에이전트 정보는 담지 않았습니다.
+        Yunhee (Zoe) Oh는 Promise Realty LLC 소속 뉴욕주 공인 부동산 세일즈퍼슨(Lic. #10401324902)입니다.
+      </p>
     </div>
   </section>
 
