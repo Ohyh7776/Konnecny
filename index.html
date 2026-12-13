@@ -1045,68 +1045,44 @@
     vertical-align: middle;
     background: var(--accent);
   }
-  .ads-years { margin-top: 20px; border-top: 1px solid var(--line-soft); }
-  .ads-year {
+  .ads-list {
+    list-style: none;
+    margin: 18px 0 0;
+    padding: 0;
+    border-top: 1px solid var(--line-soft);
+  }
+  .ad-row {
     display: grid;
-    gap: 8px;
-    padding: 14px 0 16px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 5px;
+    padding: 12px 0;
     border-bottom: 1px solid var(--line-soft);
   }
-  .ads-year-label {
-    display: flex;
-    align-items: baseline;
-    gap: 8px;
-    font-family: var(--font-label);
-    font-size: 25px;
-    line-height: 1;
-    letter-spacing: 0.01em;
-    color: var(--accent);
-  }
-  .ads-year-label .n { font-variant-numeric: tabular-nums; }
-  .ads-year-label small {
-    font-family: var(--font-body);
-    font-size: 10.5px;
-    font-weight: 600;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--muted);
-  }
-  .ads-row {
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 6px;
-  }
-  .ad-thumb {
-    display: flex;
-    flex-direction: column;
+  .ad-strip {
+    display: block;
+    width: 100%;
     padding: 0;
     border: 1px solid var(--line);
     border-radius: var(--r);
-    background: var(--card);
+    background: #FFFFFF;
     overflow: hidden;
+    line-height: 0;
     cursor: zoom-in;
     -webkit-tap-highlight-color: transparent;
     transition: border-color 0.15s ease;
   }
-  .ad-thumb img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 4 / 5;
-    object-fit: contain;
-    padding: 4px;
-    background: var(--card);
-  }
-  .ad-thumb .d {
+  .ad-strip img { display: block; width: 100%; height: auto; }
+  .ad-date {
     font-family: var(--font-label);
-    font-size: 10.5px;
-    letter-spacing: 0.09em;
+    font-size: 11.5px;
+    letter-spacing: 0.08em;
     color: var(--muted);
-    text-align: center;
-    padding: 2px 0 3px;
-    border-top: 1px solid var(--line-soft);
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+    white-space: nowrap;
   }
-  .ad-thumb:hover { border-color: var(--accent); }
-  .ad-thumb:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .ad-strip:hover { border-color: var(--accent); }
+  .ad-strip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
   /* press ads: lightbox */
   .ad-lb {
@@ -1182,9 +1158,8 @@
     .dir-label { font-size: 28px; }
     .dir-ko { font-size: 13px; flex: none; width: 44%; }
     .cards { grid-template-columns: 1fr 1fr; }
-    .ads-year { grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 20px; padding: 18px 0; }
-    .ads-row { grid-column: 1; grid-row: 1; gap: 8px; }
-    .ads-year-label { grid-column: 2; grid-row: 1; flex-direction: column; align-items: flex-end; gap: 3px; font-size: 30px; }
+    .ad-row { grid-template-columns: minmax(0, 720px) auto; align-items: center; justify-content: start; gap: 16px; padding: 13px 0; }
+    .ad-date { font-size: 12px; }
     .choices { grid-template-columns: 1fr 1fr; }
     .steps { grid-template-columns: 1fr 1fr; column-gap: 26px; }
     .contact-cta { flex-direction: row; align-items: center; }
@@ -1222,8 +1197,8 @@
     .steps li { grid-template-columns: 1fr; border-top: 2px solid var(--ink); padding: 12px 0 0; }
     .steps .s-num { grid-row: auto; margin-bottom: 4px; }
     .cards { grid-template-columns: repeat(3, 1fr); }
-    .ads-row { gap: 10px; }
-    .ads-year-label { font-size: 34px; }
+    .ad-row { grid-template-columns: minmax(0, 780px) auto; gap: 18px; }
+    .ad-date { font-size: 12.5px; }
     .about { grid-template-columns: 250px minmax(0, 1fr); gap: 36px; }
     .about-cv { grid-column: 2; }
     .dock-tag { display: block; }
@@ -1357,7 +1332,7 @@
         <a class="dir-row" href="#press">
           <span class="dir-n">02.1</span>
           <span class="dir-label">Press</span>
-          <span class="dir-ko" data-en="Newspaper ads, 2019–2021">신문 광고 내역 · 2019–2021</span>
+          <span class="dir-ko" data-en="Korea Times ads, 2019–2020">한국일보 광고 · 2019~2020</span>
           <span class="dir-arw">↗</span>
         </a>
         <a class="dir-row" href="#realestate">
@@ -1509,7 +1484,7 @@
           </div>
 
           <div class="cv-group" data-en="Industry">Industry</div>
-          <div class="cv-item"><span class="yr">2023–24</span><span data-en="Kiss Products — US beauty industry, executive administration">Kiss Products — 미국 뷰티 업계, 임원 행정</span></div>
+          <div class="cv-item"><span class="yr">2023–24</span><span data-en="US beauty industry — executive administration">미국 뷰티 업계 — 임원 행정</span></div>
           <div class="cv-item"><span class="yr">—</span><span data-en="Fashion industry — merchandising and brand work">패션 업계 — 머천다이징·브랜드 업무</span></div>
           <div class="cv-item"><span class="yr">—</span><span data-en="Korean &amp; English · based on Long Island, New York">한국어·영어 · 뉴욕 롱아일랜드 거주</span></div>
         </div>
@@ -1525,82 +1500,73 @@
           <span class="sec-kicker">Press / 광고 내역</span>
           <a class="to-top" href="#home" data-en="Index ↑">Index ↑</a>
         </div>
-        <h2 class="sec-title" data-en="Newspaper ads, 2019–2021<small>Korean daily papers · Newstar Realty years</small>">신문 광고 내역<small data-en="Korean daily papers · Newstar Realty years">한인 일간지 · 뉴스타부동산 시절</small></h2>
+        <h2 class="sec-title" data-en="2019–2020 Korea Times Ads<small>Full-page ads · Newstar Realty years</small>">2019~2020 한국일보 광고들<small data-en="Full-page ads · Newstar Realty years">한국일보 전면 광고 · 뉴스타부동산 시절</small></h2>
         <p class="press-lead" id="press-lead" data-en="Store sales are a line of work I have put my name on in the Korean community for more than five years.">가게 매매는 한인 커뮤니티에서 5년 넘게 이름을 걸고 해온 일입니다.</p>
-        <p class="sec-sub" data-en="Only my own panel, cut out of the full-page ads that ran in Korean daily papers between 2019 and 2021. Every one of them ran while I was with Newstar Realty (2019–2022); I am with Promise Realty LLC now.">
-          2019년부터 2021년까지 한인 일간지 전면 광고에 실린 제 칸만 잘라 모았습니다.
-          아래 광고는 모두 뉴스타부동산 소속 시절(2019~2022)에 게재한 것이고, 현재 소속은 Promise Realty LLC입니다.
+        <p class="sec-sub" data-en="From the full-page Korea Times ads of 2019 and 2020: my own panel with the listing ads that ran beside it, cut out one row at a time. Every one of them ran while I was with Newstar Realty (2019–2022); I am with Promise Realty LLC now.">
+          2019년과 2020년 한국일보 전면 광고에서 제 칸과 그 옆에 붙은 매물 광고를 한 줄씩 함께 잘라 모았습니다.
+          모두 뉴스타부동산 소속 시절(2019~2022)에 게재한 것이고, 현재 소속은 Promise Realty LLC입니다.
         </p>
       </div>
 
-      <div class="ads-years">
+      <ul class="ads-list">
+        <li class="ad-row">
+          <button class="ad-strip" type="button" data-date="2019.02.11" data-full="assets/ads/2019-02-11-newstar-ad.jpg">
+            <img src="assets/ads/2019-02-11-newstar-ad.jpg" alt="2019년 2월 11일 한국일보 전면 광고에서 조이 오 칸과 옆 매물 칸들을 한 줄로 함께 잘라낸 이미지" loading="lazy">
+          </button>
+          <span class="ad-date">2019.02.11</span>
+        </li>
+        <li class="ad-row">
+          <button class="ad-strip" type="button" data-date="2019.05.06" data-full="assets/ads/2019-05-06-newstar-ad.jpg">
+            <img src="assets/ads/2019-05-06-newstar-ad.jpg" alt="2019년 5월 6일 한국일보 전면 광고에서 조이 오 칸과 옆 매물 칸들을 한 줄로 함께 잘라낸 이미지" loading="lazy">
+          </button>
+          <span class="ad-date">2019.05.06</span>
+        </li>
+        <li class="ad-row">
+          <button class="ad-strip" type="button" data-date="2019.06.01" data-full="assets/ads/2019-06-01-newstar-ad.jpg">
+            <img src="assets/ads/2019-06-01-newstar-ad.jpg" alt="2019년 6월 1일 한국일보 전면 광고에서 조이 오 칸과 옆 매물 칸들을 한 줄로 함께 잘라낸 이미지" loading="lazy">
+          </button>
+          <span class="ad-date">2019.06.01</span>
+        </li>
+        <li class="ad-row">
+          <button class="ad-strip" type="button" data-date="2019.07.15" data-full="assets/ads/2019-07-15-newstar-ad.jpg">
+            <img src="assets/ads/2019-07-15-newstar-ad.jpg" alt="2019년 7월 15일 한국일보 전면 광고에서 조이 오 칸과 옆 매물 칸들을 한 줄로 함께 잘라낸 이미지" loading="lazy">
+          </button>
+          <span class="ad-date">2019.07.15</span>
+        </li>
+        <li class="ad-row">
+          <button class="ad-strip" type="button" data-date="2019.11.06" data-full="assets/ads/2019-11-06-newstar-ad.jpg">
+            <img src="assets/ads/2019-11-06-newstar-ad.jpg" alt="2019년 11월 6일 한국일보 전면 광고에서 조이 오 칸과 옆 매물 칸들을 한 줄로 함께 잘라낸 이미지" loading="lazy">
+          </button>
+          <span class="ad-date">2019.11.06</span>
+        </li>
+        <li class="ad-row">
+          <button class="ad-strip" type="button" data-date="2020.01.08" data-full="assets/ads/2020-01-08-newstar-ad.jpg">
+            <img src="assets/ads/2020-01-08-newstar-ad.jpg" alt="2020년 1월 8일 한국일보 전면 광고에서 조이 오 칸과 옆 매물 칸들을 한 줄로 함께 잘라낸 이미지" loading="lazy">
+          </button>
+          <span class="ad-date">2020.01.08</span>
+        </li>
+        <li class="ad-row">
+          <button class="ad-strip" type="button" data-date="2020.02.19" data-full="assets/ads/2020-02-19-newstar-ad.jpg">
+            <img src="assets/ads/2020-02-19-newstar-ad.jpg" alt="2020년 2월 19일 한국일보 전면 광고에서 조이 오 칸과 옆 매물 칸들을 한 줄로 함께 잘라낸 이미지" loading="lazy">
+          </button>
+          <span class="ad-date">2020.02.19</span>
+        </li>
+        <li class="ad-row">
+          <button class="ad-strip" type="button" data-date="2020.03.11" data-full="assets/ads/2020-03-11-newstar-ad.jpg">
+            <img src="assets/ads/2020-03-11-newstar-ad.jpg" alt="2020년 3월 11일 한국일보 전면 광고에서 조이 오 칸과 옆 매물 칸들을 한 줄로 함께 잘라낸 이미지" loading="lazy">
+          </button>
+          <span class="ad-date">2020.03.11</span>
+        </li>
+        <li class="ad-row">
+          <button class="ad-strip" type="button" data-date="2020.03.18" data-full="assets/ads/2020-03-18-newstar-ad.jpg">
+            <img src="assets/ads/2020-03-18-newstar-ad.jpg" alt="2020년 3월 18일 한국일보 전면 광고에서 조이 오 칸과 옆 매물 칸들을 한 줄로 함께 잘라낸 이미지" loading="lazy">
+          </button>
+          <span class="ad-date">2020.03.18</span>
+        </li>
+      </ul>
 
-        <div class="ads-year">
-          <p class="ads-year-label"><span class="n">2019</span><small data-en="5 ads">5건</small></p>
-          <div class="ads-row">
-            <button class="ad-thumb" type="button" data-date="2019.02.11" data-full="assets/ads/2019-02-11-newstar-ad.jpg">
-              <img src="assets/ads/2019-02-11-newstar-ad.jpg" alt="2019년 2월 11일 한인 일간지 전면 광고에서 잘라낸 조이 오 칸" loading="lazy">
-              <span class="d">02.11</span>
-            </button>
-            <button class="ad-thumb" type="button" data-date="2019.05.06" data-full="assets/ads/2019-05-06-newstar-ad.jpg">
-              <img src="assets/ads/2019-05-06-newstar-ad.jpg" alt="2019년 5월 6일 한인 일간지 전면 광고에서 잘라낸 조이 오 칸" loading="lazy">
-              <span class="d">05.06</span>
-            </button>
-            <button class="ad-thumb" type="button" data-date="2019.06.01" data-full="assets/ads/2019-06-01-newstar-ad.jpg">
-              <img src="assets/ads/2019-06-01-newstar-ad.jpg" alt="2019년 6월 1일 한인 일간지 전면 광고에서 잘라낸 조이 오 칸" loading="lazy">
-              <span class="d">06.01</span>
-            </button>
-            <button class="ad-thumb" type="button" data-date="2019.07.15" data-full="assets/ads/2019-07-15-newstar-ad.jpg">
-              <img src="assets/ads/2019-07-15-newstar-ad.jpg" alt="2019년 7월 15일 한인 일간지 전면 광고에서 잘라낸 조이 오 칸" loading="lazy">
-              <span class="d">07.15</span>
-            </button>
-            <button class="ad-thumb" type="button" data-date="2019.11.06" data-full="assets/ads/2019-11-06-newstar-ad.jpg">
-              <img src="assets/ads/2019-11-06-newstar-ad.jpg" alt="2019년 11월 6일 한인 일간지 전면 광고에서 잘라낸 조이 오 칸" loading="lazy">
-              <span class="d">11.06</span>
-            </button>
-          </div>
-        </div>
-
-        <div class="ads-year">
-          <p class="ads-year-label"><span class="n">2020</span><small data-en="4 ads">4건</small></p>
-          <div class="ads-row">
-            <button class="ad-thumb" type="button" data-date="2020.01.08" data-full="assets/ads/2020-01-08-newstar-ad.jpg">
-              <img src="assets/ads/2020-01-08-newstar-ad.jpg" alt="2020년 1월 8일 한인 일간지 전면 광고에서 잘라낸 조이 오 칸" loading="lazy">
-              <span class="d">01.08</span>
-            </button>
-            <button class="ad-thumb" type="button" data-date="2020.02.19" data-full="assets/ads/2020-02-19-newstar-ad.jpg">
-              <img src="assets/ads/2020-02-19-newstar-ad.jpg" alt="2020년 2월 19일 한인 일간지 전면 광고에서 잘라낸 조이 오 칸" loading="lazy">
-              <span class="d">02.19</span>
-            </button>
-            <button class="ad-thumb" type="button" data-date="2020.03.11" data-full="assets/ads/2020-03-11-newstar-ad.jpg">
-              <img src="assets/ads/2020-03-11-newstar-ad.jpg" alt="2020년 3월 11일 한인 일간지 전면 광고에서 잘라낸 조이 오 칸" loading="lazy">
-              <span class="d">03.11</span>
-            </button>
-            <button class="ad-thumb" type="button" data-date="2020.03.18" data-full="assets/ads/2020-03-18-newstar-ad.jpg">
-              <img src="assets/ads/2020-03-18-newstar-ad.jpg" alt="2020년 3월 18일 한인 일간지 전면 광고에서 잘라낸 조이 오 칸" loading="lazy">
-              <span class="d">03.18</span>
-            </button>
-          </div>
-        </div>
-
-        <div class="ads-year">
-          <p class="ads-year-label"><span class="n">2021</span><small data-en="2 ads">2건</small></p>
-          <div class="ads-row">
-            <button class="ad-thumb" type="button" data-date="2021.03.31" data-full="assets/ads/2021-03-31-newstar-ad.jpg">
-              <img src="assets/ads/2021-03-31-newstar-ad.jpg" alt="2021년 3월 31일 한인 일간지 전면 광고에서 잘라낸 조이 오 칸" loading="lazy">
-              <span class="d">03.31</span>
-            </button>
-            <button class="ad-thumb" type="button" data-date="2021.04.08" data-full="assets/ads/2021-04-08-newstar-ad.jpg">
-              <img src="assets/ads/2021-04-08-newstar-ad.jpg" alt="2021년 4월 8일 한인 일간지 전면 광고에서 잘라낸 조이 오 칸" loading="lazy">
-              <span class="d">04.08</span>
-            </button>
-          </div>
-        </div>
-
-      </div>
-
-      <p class="press-note" data-en="Each image is only my own panel, cut from the full-page newspaper ad of that date; listings, prices and other agents' information were left out. I am a New York Licensed Real Estate Salesperson (Lic. #10401324902) affiliated with Promise Realty LLC.">
-        이미지는 해당 날짜 신문 전면 광고에서 제 칸만 잘라낸 것이며, 매물·가격과 다른 에이전트 정보는 담지 않았습니다.
+      <p class="press-note" data-en="Each strip is my own panel together with the listing ads that ran beside it in that date's Korea Times full-page ad; other agents' photos, names and numbers are not included. I am a New York Licensed Real Estate Salesperson (Lic. #10401324902) affiliated with Promise Realty LLC.">
+        이미지는 해당 날짜 한국일보 전면 광고에서 제 칸과 같은 줄에 붙은 제 매물 광고를 함께 잘라낸 것이며, 다른 에이전트의 사진·이름·연락처는 담지 않았습니다.
         Yunhee (Zoe) Oh는 Promise Realty LLC 소속 뉴욕주 공인 부동산 세일즈퍼슨(Lic. #10401324902)입니다.
       </p>
     </div>
@@ -1609,7 +1575,7 @@
   <!-- press ads: lightbox -->
   <div class="ad-lb" id="ad-lb" role="dialog" aria-modal="true" aria-label="신문 광고 크게 보기" hidden>
     <div class="ad-lb-bar">
-      <p class="ad-lb-cap"><span id="ad-lb-date">2019.02.11</span><span id="ad-lb-meta">한인 일간지 전면 광고 · 조이 오 칸</span></p>
+      <p class="ad-lb-cap"><span id="ad-lb-date">2019.02.11</span><span id="ad-lb-meta">한국일보 전면 광고 · 조이 오 칸 + 매물</span></p>
       <button class="ad-lb-x" id="ad-lb-x" type="button" aria-label="닫기">✕</button>
     </div>
     <div class="ad-lb-body">
@@ -2375,7 +2341,7 @@
     var lbX = document.getElementById("ad-lb-x");
     var lbPrev = document.getElementById("ad-lb-prev");
     var lbNext = document.getElementById("ad-lb-next");
-    var thumbs = Array.prototype.slice.call(document.querySelectorAll(".ad-thumb"));
+    var thumbs = Array.prototype.slice.call(document.querySelectorAll(".ad-strip"));
     var cur = 0;
     var returnTo = null;
 
@@ -2386,7 +2352,7 @@
       lbImg.src = b.getAttribute("data-full");
       lbImg.alt = img ? img.alt : "";
       lbDate.textContent = b.getAttribute("data-date");
-      lbMeta.textContent = t("한인 일간지 전면 광고 · 조이 오 칸", "Korean daily newspaper ad · Zoe Oh's panel");
+      lbMeta.textContent = t("한국일보 전면 광고 · 조이 오 칸 + 매물", "Korea Times full-page ad · Zoe Oh panel + listings");
       lbRetryReset();
     }
 

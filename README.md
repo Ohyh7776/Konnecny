@@ -8,7 +8,7 @@ Static site, served by GitHub Pages from the repository root (`main` branch).
 | File | What it is |
 | --- | --- |
 | `index.html` | The single page — seven blocks (Home · About · Press/광고 내역 · Real Estate · Discover · Journal · Contact), KO/EN toggle |
-| `assets/ads/` | Newspaper-ad clippings for the Press section (2019–2021, only Zoe's own panel). Source scans and crops are kept outside the repo; each file is 640px wide JPEG |
+| `assets/ads/` | Newspaper-ad strips for the Press section (2019–2020 Korea Times ads; each strip is Zoe's own panel plus the listing ads beside it in that row). Source scans and crops are kept outside the repo; each file is a 1500px-wide JPEG |
 | `blog.html` | Blog list — four categories (맛집 · 10대와 갈 곳 · 쇼핑 · 새로 생긴 곳), filter buttons, card grid |
 | `blog/` | Blog posts. `2026-12-22-manhattan-first-day.html` is the post template; `README.md` explains how to add photos and posts |
 | `blog/blog.css` | Stylesheet shared by the blog pages (same tokens as `index.html`) |
@@ -28,11 +28,12 @@ Static site, served by GitHub Pages from the repository root (`main` branch).
 
 ## Press section (광고 내역)
 
-`<section id="press">` sits right after About. Each `<figure class="ad-card">` is one dated
-newspaper clipping, with only the publication date and "한인 일간지" in the caption.
-The lead line above the gallery ("가게 매매는 한인 커뮤니티에서 5년 넘게 이름을 걸고 해온 일입니다.")
-is a single `<p id="press-lead">` element — edit that one line to change it (the English version
-is the same element's `data-en`).
+`<section id="press">` sits right after About. Each `<li class="ad-row">` holds one dated strip
+(`button.ad-strip` + `span.ad-date`) in a single vertical list, newest check first: no year
+groups or counts. 2021 clips are kept in `assets/ads/` but left out of the list. Clicking a strip
+opens the lightbox (`#ad-lb`). The lead line above the list
+("가게 매매는 한인 커뮤니티에서 5년 넘게 이름을 걸고 해온 일입니다.") is a single `<p id="press-lead">`
+element — edit that one line to change it (the English version is the same element's `data-en`).
 
 ## Editing the site
 
