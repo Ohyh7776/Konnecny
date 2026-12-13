@@ -2408,6 +2408,18 @@
       b.addEventListener("click", function () { openLb(i); });
     });
 
+    /* A thumbnail that came back empty (a CDN hiccup) gets one retry. */
+    thumbs.forEach(function (b) {
+      var img = b.querySelector("img");
+      if (!img) return;
+      var tries = 0;
+      img.addEventListener("error", function () {
+        if (tries > 0) return;
+        tries++;
+        img.src = img.getAttribute("src").split("?")[0] + "?r=" + Date.now();
+      });
+    });
+
     lbX.addEventListener("click", closeLb);
     lbPrev.addEventListener("click", function () { paintLb(cur - 1); });
     lbNext.addEventListener("click", function () { paintLb(cur + 1); });
