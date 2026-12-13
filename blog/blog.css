@@ -364,6 +364,7 @@ a.post:hover { border-color: var(--accent); }
   letter-spacing: -0.04em;
   margin-bottom: 16px;
 }
+.br-wide { display: none; }
 .art-meta {
   display: grid;
   gap: 0;
@@ -598,6 +599,7 @@ figcaption .ph-n { font-family: var(--font-label); letter-spacing: 0.12em; color
   .page-head h1 { font-size: 40px; }
   .cards { grid-template-columns: 1fr 1fr; gap: 14px; }
   .art-title { font-size: 36px; }
+  .br-wide { display: inline; }
   .art-meta { grid-template-columns: 1fr 1fr; column-gap: 24px; }
   .art-meta > div:nth-child(3),
   .art-meta > div:nth-child(4) { border-bottom: 0; }
