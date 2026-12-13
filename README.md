@@ -7,7 +7,7 @@ Static site, served by GitHub Pages from the repository root (`main` branch).
 
 | File | What it is |
 | --- | --- |
-| `index.html` | The single page — seven blocks (Home · About · Press/광고 내역 · Real Estate · Discover · Journal · Contact), KO/EN toggle |
+| `index.html` | The single page — eight blocks (Home · About · Press/광고 내역 · Real Estate · Remote Setup · Discover · Journal · Contact), KO/EN toggle |
 | `assets/ads/` | Newspaper-ad strips for the Press section (2019–2020 Korea Times ads; each strip is Zoe's own panel plus the listing ads beside it in that row). Source scans and crops are kept outside the repo; each file is a 1500px-wide JPEG |
 | `blog.html` | Blog list — four categories (맛집 · 10대와 갈 곳 · 쇼핑 · 새로 생긴 곳), filter buttons, card grid |
 | `blog/` | Blog posts. `2026-12-22-manhattan-first-day.html` is the post template; `README.md` explains how to add photos and posts |
@@ -34,6 +34,21 @@ groups or counts. 2021 clips are kept in `assets/ads/` but left out of the list.
 opens the lightbox (`#ad-lb`). The lead line above the list
 ("가게 매매는 한인 커뮤니티에서 5년 넘게 이름을 걸고 해온 일입니다.") is a single `<p id="press-lead">`
 element — edit that one line to change it (the English version is the same element's `data-en`).
+
+## Real Estate scope and the Remote Setup section
+
+`<section id="realestate">` lists nine business types (dry cleaners, laundries, bagel shops,
+cafés & bakeries, restaurants, liquor & wine stores, nail salons, hair & beauty salons,
+K-beauty & spas) plus residential and commercial buildings. The same list is repeated in the
+home pillar card and in the About CV, so a change to the line-up goes in all three places.
+
+`<section id="remote">` (Remote Setup, 04) is the four-step block for owners in Korea —
+scouting before the flight, build-out and repairs on site, the local professional team, and
+remote management after opening. Cards use `.rs-grid` / `.rs-card`; the home band above the
+pillars (`.rs-band`) links to it. The section's note keeps legal, tax, immigration and
+licensing advice with each licensed professional, and brokerage deals with Promise Realty LLC.
+Section numbers (03 Real Estate · 04 Remote Setup · 05 Discover · 06 Journal · 07 Contact) are
+repeated in the home index rows and each `.sec-kicker`.
 
 ## Editing the site
 
