@@ -2387,6 +2387,7 @@
       lbImg.alt = img ? img.alt : "";
       lbDate.textContent = b.getAttribute("data-date");
       lbMeta.textContent = t("한인 일간지 전면 광고 · 조이 오 칸", "Korean daily newspaper ad · Zoe Oh's panel");
+      lbRetryReset();
     }
 
     function openLb(i) {
@@ -2408,16 +2409,24 @@
       b.addEventListener("click", function () { openLb(i); });
     });
 
-    /* A thumbnail that came back empty (a CDN hiccup) gets one retry. */
-    thumbs.forEach(function (b) {
-      var img = b.querySelector("img");
-      if (!img) return;
+    /* A thumbnail or the lightbox image that comes back empty (a CDN hiccup) gets one retry. */
+    function retryOnce(img, reset) {
       var tries = 0;
+      if (reset) tries = 0;
       img.addEventListener("error", function () {
         if (tries > 0) return;
         tries++;
-        img.src = img.getAttribute("src").split("?")[0] + "?r=" + Date.now();
+        var src = img.getAttribute("src") || "";
+        if (!src) return;
+        img.src = src.split("?")[0] + "?r=" + Date.now();
       });
+      return function () { tries = 0; };
+    }
+
+    var lbRetryReset = retryOnce(lbImg);
+    thumbs.forEach(function (b) {
+      var img = b.querySelector("img");
+      if (img) retryOnce(img);
     });
 
     lbX.addEventListener("click", closeLb);
