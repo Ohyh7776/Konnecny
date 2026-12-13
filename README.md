@@ -16,7 +16,7 @@ Static site, served by GitHub Pages from the repository root (`main` branch).
 ## Things to change when the domain is connected
 
 1. In `index.html`, switch `canonical`, `og:url` and `og:image` from
-   `https://ohyh7776.github.io/konnecny/` to `https://konnecny.com/`.
+   `https://ohyh7776.github.io/Konnecny/` to `https://konnecny.com/`.
 2. In `index.html`, set `CONTACT_EMAIL` (near the bottom script) to the business address
    so the inquiry button opens a mail draft.
 
