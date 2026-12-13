@@ -1,0 +1,2066 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#F7F8F6">
+<title>Konnec — Korea ↔ New York Bridge</title>
+<meta name="description" content="Konnec — Korea ↔ New York Bridge. Real estate, co-op/condo board packages, small business &amp; US market entry.">
+<meta name="author" content="Yunhee (Zoe) Oh">
+<!-- Public site meta. When konnecny.com points at GitHub Pages, change the three
+     absolute URLs below (canonical, og:url, og:image) from ohyh7776.github.io/konnecny/ to https://konnecny.com/ -->
+<link rel="canonical" href="https://ohyh7776.github.io/konnecny/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Konnec">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="Konnec — Korea ↔ New York Bridge">
+<meta property="og:description" content="Real estate and settling in New York on one side, Korean brands finding their way onto a US shelf on the other.">
+<meta property="og:url" content="https://ohyh7776.github.io/konnecny/">
+<meta property="og:image" content="https://ohyh7776.github.io/konnecny/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Konnec — Korea ↔ New York Bridge">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Konnec — Korea ↔ New York Bridge">
+<meta name="twitter:description" content="Real estate and settling in New York · Korean brands into the US market.">
+<meta name="twitter:image" content="https://ohyh7776.github.io/konnecny/og-image.png">
+<style>
+  :root {
+    --paper: #F7F8F6;
+    --card: #FFFFFF;
+    --ink: #0F1F18;
+    --muted: #54665D;
+    --line: #DCE4DE;
+    --line-soft: #E9EEEB;
+    --accent: #0F3D2E;
+    --accent-bg: #0F3D2E;
+    --accent-ink: #FFFFFF;
+    --wash: #EDF2EE;
+    --wash-2: #E2EAE4;
+    --font-body: "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-label: "Barlow Condensed", "Pretendard", sans-serif;
+    --max: 1120px;
+    --pad: 22px;
+    --r: 4px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #0A1310;
+      --card: #101E19;
+      --ink: #F0F4F1;
+      --muted: #9DAFA6;
+      --line: #23352D;
+      --line-soft: #1B2A24;
+      --accent: #8FC4AC;
+      --accent-bg: #1B5743;
+      --accent-ink: #F2F7F4;
+      --wash: #12211B;
+      --wash-2: #17291F;
+    }
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+  [hidden] { display: none !important; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.62;
+    letter-spacing: -0.01em;
+    -webkit-font-smoothing: antialiased;
+    padding-bottom: calc(80px + env(safe-area-inset-bottom));
+  }
+
+  a { color: inherit; }
+
+  .wrap {
+    width: 100%;
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 0 var(--pad);
+  }
+
+  /* ── header ─────────────────────────────────────────── */
+  .site-head {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+  }
+  .head-in {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    height: 60px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    flex: 1;
+    min-width: 0;
+  }
+  .brand-logo-img {
+    height: 32px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+  }
+  @media (prefers-color-scheme: dark) {
+    .brand-logo-img {
+      mix-blend-mode: normal;
+      background: #FFFFFF;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+  }
+  .mark {
+    width: 30px;
+    height: 27px;
+    color: var(--accent);
+    flex: none;
+    display: block;
+  }
+  .wordmark {
+    font-family: var(--font-label);
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    line-height: 1;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .head-nav {
+    display: none;
+    gap: 16px;
+    font-family: var(--font-label);
+    font-size: 14px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .head-nav a { text-decoration: none; padding: 6px 0; border-bottom: 1px solid transparent; white-space: nowrap; }
+  .head-nav a:hover { color: var(--ink); border-bottom-color: var(--accent); }
+
+  .lang {
+    display: inline-flex;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 2px;
+    gap: 2px;
+    background: var(--card);
+    flex: none;
+  }
+  .lang button {
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    font-family: var(--font-label);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    padding: 5px 11px;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  .lang button[aria-pressed="true"] {
+    background: var(--accent-bg);
+    color: var(--accent-ink);
+  }
+
+  /* ── sections ──────────────────────────────────────── */
+  section { scroll-margin-top: 68px; }
+
+  .sec { padding: 40px 0 34px; border-bottom: 1px solid var(--line); }
+  .sec-head { margin-bottom: 22px; }
+  .sec-head-top {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 7px;
+  }
+  .sec-kicker {
+    font-family: var(--font-label);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .to-top {
+    font-family: var(--font-label);
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .to-top:hover { color: var(--ink); }
+  .sec-title {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    line-height: 1.2;
+  }
+  .sec-title small {
+    display: block;
+    font-family: var(--font-label);
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-top: 6px;
+  }
+  .sec-sub {
+    font-size: 13.5px;
+    color: var(--muted);
+    margin-top: 9px;
+    max-width: 580px;
+  }
+
+  /* ── HOME ──────────────────────────────────────────── */
+  .home { padding-top: 30px; }
+  .hero { position: relative; overflow: hidden; }
+  .hero-art {
+    position: absolute;
+    top: -14px;
+    right: -50px;
+    width: 280px;
+    height: 280px;
+    color: var(--accent);
+    opacity: 0.08;
+    pointer-events: none;
+  }
+  .hero-art svg { width: 100%; height: 100%; display: block; }
+  .hero-in { position: relative; padding: 12px 0 26px; }
+  .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-family: var(--font-label);
+    font-size: 13.5px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 16px;
+  }
+  .eyebrow::before { content: ""; width: 26px; height: 1px; background: var(--accent); flex: none; }
+  h1 {
+    font-size: 36px;
+    line-height: 1.14;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    margin-bottom: 13px;
+  }
+  h1 em {
+    font-style: normal;
+    color: var(--accent);
+    background: linear-gradient(transparent 62%, var(--wash-2) 62%, var(--wash-2) 94%, transparent 94%);
+  }
+  .hero-sub { font-size: 14.5px; color: var(--muted); max-width: 520px; }
+
+  /* ── directory index ───────────────────────────────── */
+  .index { border-top: 1px solid var(--ink); }
+  .dir-row {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    padding: 15px 2px 14px;
+    border-bottom: 1px solid var(--line);
+    text-decoration: none;
+    position: relative;
+    transition: background 0.16s ease, padding-left 0.16s ease;
+  }
+  .dir-row:hover, .dir-row:focus-visible {
+    background: var(--wash);
+    padding-left: 10px;
+  }
+  .dir-n {
+    font-family: var(--font-label);
+    font-size: 12.5px;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+    flex: none;
+    width: 22px;
+    padding-top: 3px;
+  }
+  .dir-label {
+    font-family: var(--font-label);
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    line-height: 1.1;
+    flex: none;
+  }
+  .dir-ko {
+    font-size: 12.5px;
+    color: var(--muted);
+    line-height: 1.45;
+    flex: 1;
+    min-width: 0;
+  }
+  .dir-arw {
+    font-family: var(--font-label);
+    font-size: 16px;
+    color: var(--accent);
+    flex: none;
+    padding-top: 1px;
+  }
+  .dir-subs {
+    border-bottom: 1px solid var(--line);
+    padding: 4px 0 8px 34px;
+    border-left: 1px solid var(--line);
+    margin-left: 22px;
+  }
+  .dir-sub {
+    display: flex;
+    align-items: baseline;
+    gap: 9px;
+    padding: 7px 2px 7px 0;
+    text-decoration: none;
+    font-size: 12.5px;
+    color: var(--muted);
+    line-height: 1.4;
+  }
+  .dir-sub:hover { color: var(--ink); }
+  .dir-sub .sn {
+    font-family: var(--font-label);
+    font-size: 11.5px;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    flex: none;
+  }
+
+  /* ── two pillars ───────────────────────────────────── */
+  .pillars {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin-top: 26px;
+  }
+  .pil {
+    display: flex;
+    flex-direction: column;
+    padding: 18px;
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+    background: var(--card);
+    text-decoration: none;
+  }
+  .pil-tag {
+    font-family: var(--font-label);
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 8px;
+  }
+  .pil h3 {
+    font-size: 17.5px;
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.3;
+    margin-bottom: 7px;
+  }
+  .pil p { font-size: 12.5px; color: var(--muted); line-height: 1.6; margin-bottom: 12px; flex: 1; }
+  .pil-keys { display: flex; flex-wrap: wrap; gap: 5px; }
+  .pil-keys span {
+    font-size: 11.5px;
+    padding: 3px 8px;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    color: var(--muted);
+  }
+  .pil-go {
+    margin-top: 13px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--accent);
+    border-bottom: 1px solid currentColor;
+    align-self: flex-start;
+    padding-bottom: 1px;
+  }
+  .pil.solid { background: var(--accent-bg); border-color: var(--accent-bg); }
+  .pil.solid .pil-tag { color: var(--accent-ink); opacity: 0.62; }
+  .pil.solid h3 { color: var(--accent-ink); }
+  .pil.solid p { color: var(--accent-ink); opacity: 0.78; }
+  .pil.solid .pil-keys span { border-color: rgba(255, 255, 255, 0.3); color: var(--accent-ink); opacity: 0.85; }
+  .pil.solid .pil-go { color: var(--accent-ink); }
+
+  .bridge-line {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 22px;
+    font-family: var(--font-label);
+    font-size: 11.5px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .bridge-line::before, .bridge-line::after {
+    content: "";
+    height: 1px;
+    background: var(--line);
+    flex: 1;
+  }
+
+  /* ── ABOUT ─────────────────────────────────────────── */
+  .about {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  .portrait-frame {
+    position: relative;
+    aspect-ratio: 3 / 4;
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+    background: var(--wash);
+    overflow: hidden;
+  }
+  .portrait-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+  }
+  .portrait-frame svg {
+    position: absolute;
+    width: 150%;
+    height: 150%;
+    color: var(--accent);
+    opacity: 0.06;
+  }
+  .portrait-frame .pf-tag {
+    font-family: var(--font-label);
+    font-size: 12px;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--muted);
+    position: relative;
+  }
+  .portrait-frame .pf-note {
+    font-size: 11.5px;
+    color: var(--muted);
+    position: relative;
+    text-align: center;
+    padding: 0 18px;
+    line-height: 1.5;
+  }
+  .about-name {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    line-height: 1.15;
+    margin-bottom: 5px;
+  }
+  .about-role {
+    font-family: var(--font-label);
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    line-height: 1.6;
+    margin-bottom: 14px;
+  }
+  .about p { font-size: 13.5px; color: var(--muted); line-height: 1.72; margin-bottom: 11px; }
+  .cv { margin-top: 6px; }
+  .cv-group {
+    font-family: var(--font-label);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    padding: 14px 0 6px;
+    border-top: 1px solid var(--line-soft);
+  }
+  .cv-item { display: flex; gap: 10px; padding: 5px 0; font-size: 12.5px; line-height: 1.55; }
+  .cv-item .yr {
+    font-family: var(--font-label);
+    font-size: 12px;
+    color: var(--muted);
+    letter-spacing: 0.06em;
+    flex: none;
+    width: 74px;
+    padding-top: 1px;
+  }
+
+  /* ── scope chips ───────────────────────────────────── */
+  .scope-bar {
+    border-top: 1px solid var(--ink);
+    border-bottom: 1px solid var(--line);
+    padding: 11px 0 12px;
+    display: grid;
+    gap: 11px;
+  }
+  .scope-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 12px; }
+  .scope-cap {
+    font-family: var(--font-label);
+    font-size: 11.5px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    flex: 0 0 100%;
+  }
+  .scope { display: flex; flex-wrap: wrap; gap: 6px; }
+  .scope span {
+    font-size: 12px;
+    line-height: 1.3;
+    padding: 5px 10px;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    background: var(--card);
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .scope.biz span {
+    border-color: var(--accent);
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .scope-caption {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 4px;
+    line-height: 1.55;
+  }
+
+  /* ── discover: sample inquiry ──────────────────────── */
+  .ship-cta {
+    margin-top: 22px;
+    padding: 16px;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 var(--r) var(--r) 0;
+    background: var(--wash);
+    display: grid;
+    gap: 12px;
+  }
+  .ship-cta b {
+    display: block;
+    font-family: var(--font-label);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 5px;
+  }
+  .ship-cta span {
+    display: block;
+    font-size: 12.5px;
+    color: var(--muted);
+    line-height: 1.62;
+  }
+  .ship-cta .btn { justify-self: start; }
+
+  .scope-bar + .svc { border-top: 1px solid var(--line); }
+
+  /* ── service rows ──────────────────────────────────── */
+  .svc {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4px 24px;
+    padding: 22px 0;
+    border-top: 1px solid var(--line);
+  }
+  .svc:first-of-type { border-top: 1px solid var(--ink); }
+  .svc-num {
+    font-family: var(--font-label);
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: var(--accent);
+    line-height: 1;
+  }
+  .svc-kicker {
+    font-family: var(--font-label);
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  .svc h3 {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    line-height: 1.35;
+    margin-bottom: 8px;
+  }
+  .svc p { font-size: 13.5px; color: var(--muted); margin-bottom: 12px; }
+  .svc-list { list-style: none; display: grid; gap: 5px; }
+  .svc-list li {
+    position: relative;
+    padding-left: 15px;
+    font-size: 13px;
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  .svc-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 6px;
+    height: 1px;
+    background: var(--accent);
+  }
+  .svc-price {
+    margin-top: 14px;
+    padding: 12px 14px;
+    background: var(--wash);
+    border-radius: var(--r);
+    align-self: start;
+  }
+  .price {
+    display: block;
+    font-family: var(--font-label);
+    font-size: 27px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    line-height: 1.1;
+    color: var(--ink);
+  }
+  .price-note { display: block; font-size: 12.5px; color: var(--muted); line-height: 1.45; margin-top: 4px; }
+
+  /* ── flow steps ────────────────────────────────────── */
+  .steps { list-style: none; display: grid; gap: 0; margin-top: 6px; }
+  .steps li {
+    display: grid;
+    grid-template-columns: 32px minmax(0, 1fr);
+    gap: 2px 10px;
+    padding: 12px 0;
+    border-top: 1px solid var(--line-soft);
+  }
+  .steps .s-num {
+    font-family: var(--font-label);
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    grid-row: span 2;
+    padding-top: 1px;
+  }
+  .steps b { font-size: 13.5px; font-weight: 700; letter-spacing: -0.015em; }
+  .steps span.s-txt { font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+
+  .note {
+    margin-top: 22px;
+    padding: 15px 16px 15px 18px;
+    border-left: 3px solid var(--accent);
+    background: var(--wash);
+    border-radius: 0 var(--r) var(--r) 0;
+    font-size: 12.5px;
+    color: var(--muted);
+    line-height: 1.65;
+  }
+  .note b {
+    display: block;
+    font-family: var(--font-label);
+    font-size: 12.5px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 5px;
+  }
+
+  /* ── JOURNAL ───────────────────────────────────────── */
+  .tabs-wrap { margin: 0 calc(var(--pad) * -1); padding: 0 var(--pad); overflow: hidden; }
+  .tabs {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    padding: 2px 0 12px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab {
+    flex: none;
+    white-space: nowrap;
+    padding: 7px 13px;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    background: var(--card);
+    color: var(--muted);
+    font-family: var(--font-body);
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    cursor: pointer;
+  }
+  .tab[aria-pressed="true"] {
+    background: var(--accent-bg);
+    border-color: var(--accent-bg);
+    color: var(--accent-ink);
+  }
+  .cards { display: grid; grid-template-columns: 1fr; gap: 11px; margin-top: 6px; }
+  .post {
+    display: flex;
+    flex-direction: column;
+    padding: 17px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+  }
+  .post-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-label);
+    font-size: 11.5px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 10px;
+  }
+  .post-meta .draft { color: var(--accent); }
+  .post h3 {
+    font-size: 15.5px;
+    font-weight: 700;
+    line-height: 1.42;
+    letter-spacing: -0.02em;
+    margin-bottom: 7px;
+  }
+  .post p { font-size: 12.5px; color: var(--muted); line-height: 1.58; margin-bottom: 13px; flex: 1; }
+  .post a {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 1px;
+    align-self: flex-start;
+  }
+  .journal-foot {
+    margin-top: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .journal-foot a {
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 1px;
+  }
+
+  /* ── CONTACT ───────────────────────────────────────── */
+  .contact-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+  .step-label {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    font-family: var(--font-label);
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 9px;
+  }
+  .step-label .n { color: var(--accent); }
+  .choices { display: grid; grid-template-columns: 1fr; gap: 8px; margin-bottom: 20px; }
+  .choice {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    width: 100%;
+    text-align: left;
+    padding: 13px 14px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+    cursor: pointer;
+    font-family: var(--font-body);
+    color: var(--ink);
+    transition: border-color 0.15s ease, background 0.15s ease;
+  }
+  .choice:hover { border-color: var(--accent); }
+  .choice .box {
+    flex: none;
+    width: 17px;
+    height: 17px;
+    margin-top: 2px;
+    margin-left: auto;
+    border: 1.5px solid var(--line);
+    border-radius: 2px;
+    background: var(--card);
+    position: relative;
+  }
+  .choice[aria-pressed="true"] { border-color: var(--accent-bg); background: var(--wash); }
+  .choice[aria-pressed="true"] .box { border-color: var(--accent-bg); background: var(--accent-bg); }
+  .choice[aria-pressed="true"] .box::after {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 1px;
+    width: 6px;
+    height: 10px;
+    border: solid var(--accent-ink);
+    border-width: 0 2px 2px 0;
+    transform: rotate(42deg);
+  }
+  .choice-txt strong { display: block; font-size: 14px; font-weight: 700; letter-spacing: -0.015em; line-height: 1.4; }
+  .choice-txt small { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .choice .c-no {
+    font-family: var(--font-label);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    color: var(--accent);
+    flex: none;
+    padding-top: 2px;
+  }
+
+  .c-panel { border-top: 1px solid var(--line-soft); padding-top: 12px; margin-bottom: 18px; }
+  .c-panel-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 4px;
+  }
+  .c-panel-head b { font-size: 13px; font-weight: 700; }
+  .c-count {
+    font-family: var(--font-label);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+  }
+  .chk {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    width: 100%;
+    text-align: left;
+    padding: 10px 2px;
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid var(--line-soft);
+    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: 13px;
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  .chk .box {
+    flex: none;
+    width: 16px;
+    height: 16px;
+    margin-top: 3px;
+    border: 1.5px solid var(--line);
+    border-radius: 2px;
+    background: var(--card);
+    position: relative;
+  }
+  .chk[aria-pressed="true"] .box { border-color: var(--accent-bg); background: var(--accent-bg); }
+  .chk[aria-pressed="true"] .box::after {
+    content: "";
+    position: absolute;
+    left: 3px;
+    top: 0;
+    width: 6px;
+    height: 10px;
+    border: solid var(--accent-ink);
+    border-width: 0 2px 2px 0;
+    transform: rotate(42deg);
+  }
+  .chk[aria-pressed="true"] .chk-txt { color: var(--muted); }
+
+  .field { margin-bottom: 16px; }
+  .field label {
+    display: block;
+    font-family: var(--font-label);
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 7px;
+  }
+  textarea {
+    width: 100%;
+    min-height: 92px;
+    padding: 12px 13px;
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+    background: var(--card);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 13.5px;
+    line-height: 1.6;
+    resize: vertical;
+  }
+  textarea:focus { outline: none; border-color: var(--accent); }
+
+  .contact-cta { display: flex; flex-direction: column; gap: 9px; align-items: flex-start; }
+  .contact-info { display: grid; gap: 8px; }
+  .ci-row {
+    display: flex;
+    gap: 12px;
+    padding: 11px 0;
+    border-top: 1px solid var(--line-soft);
+    font-size: 12.5px;
+    color: var(--muted);
+    line-height: 1.55;
+  }
+  .ci-row:first-child { border-top: 1px solid var(--ink); }
+  .ci-row b {
+    font-family: var(--font-label);
+    font-size: 11.5px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    flex: none;
+    width: 76px;
+    padding-top: 1px;
+  }
+
+  /* buttons */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 18px;
+    border-radius: var(--r);
+    border: 1px solid var(--accent-bg);
+    background: var(--accent-bg);
+    color: var(--accent-ink);
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    line-height: 1.2;
+    cursor: pointer;
+  }
+  .btn .arw { font-size: 13px; opacity: 0.75; }
+  .btn.ghost { background: transparent; color: var(--ink); border-color: var(--line); }
+  .btn.ghost:hover { border-color: var(--accent); }
+  .save-note { font-size: 11.5px; color: var(--muted); }
+
+  /* ── footer ────────────────────────────────────────── */
+  .site-foot { padding: 28px 0 calc(28px + env(safe-area-inset-bottom)); }
+  .foot-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 13px;
+  }
+  .foot-top .mark { width: 24px; height: 22px; }
+  .foot-top .wordmark { font-size: 18px; }
+  .foot-lines { display: grid; gap: 4px; font-size: 12px; color: var(--muted); line-height: 1.6; }
+  .foot-lines b { color: var(--ink); font-weight: 600; }
+  .foot-legal { margin-top: 11px; font-size: 11px; color: var(--muted); line-height: 1.6; }
+
+  /* ── dock ──────────────────────────────────────────── */
+  .dock {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 50;
+    background: var(--paper);
+    border-top: 1px solid var(--line);
+    padding: 9px 0 calc(9px + env(safe-area-inset-bottom));
+  }
+  .dock-in { display: flex; align-items: center; gap: 10px; }
+  .dock-tag {
+    display: none;
+    font-family: var(--font-label);
+    font-size: 12.5px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    flex: 1;
+    min-width: 0;
+  }
+  .dock .btn { flex: 1; justify-content: space-between; padding: 11px 16px; }
+  .dock .btn.ghost { flex: none; justify-content: center; }
+
+  /* ── wide ──────────────────────────────────────────── */
+  @media (min-width: 640px) {
+    :root { --pad: 32px; }
+    h1 { font-size: 46px; }
+    .pillars { grid-template-columns: 1fr 1fr; gap: 14px; }
+    .dir-label { font-size: 28px; }
+    .dir-ko { font-size: 13px; flex: none; width: 44%; }
+    .cards { grid-template-columns: 1fr 1fr; }
+    .choices { grid-template-columns: 1fr 1fr; }
+    .steps { grid-template-columns: 1fr 1fr; column-gap: 26px; }
+    .contact-cta { flex-direction: row; align-items: center; }
+    .about { grid-template-columns: 220px minmax(0, 1fr); gap: 26px; }
+    .about-main { grid-column: 2; }
+    .about-cv { grid-column: 1 / -1; }
+  }
+
+  @media (min-width: 900px) {
+    :root { --pad: 40px; }
+    body { font-size: 15.5px; }
+    .head-in { height: 68px; }
+    h1 { font-size: 54px; letter-spacing: -0.045em; }
+    .hero-art { width: 440px; height: 440px; right: -64px; top: -46px; opacity: 0.09; }
+    .hero-in { padding: 20px 0 34px; }
+    section { scroll-margin-top: 78px; }
+    .hero-sub { font-size: 15.5px; }
+    .home { padding-top: 40px; }
+    .sec { padding: 56px 0 48px; }
+    .sec-title { font-size: 30px; }
+    .dir-row { padding: 18px 2px 17px; }
+    .dir-row:hover { padding-left: 14px; }
+    .dir-label { font-size: 34px; }
+    .dir-ko { width: auto; flex: 1; font-size: 13.5px; }
+    .dir-subs { margin-left: 22px; padding-left: 40px; display: grid; grid-template-columns: 1fr 1fr; column-gap: 30px; }
+    .scope-cap { flex: 0 0 132px; }
+    .scope-row { flex-wrap: nowrap; gap: 12px; }
+    .ship-cta { grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 20px; padding: 20px; }
+    .svc { grid-template-columns: 58px minmax(0, 1fr) 265px; gap: 0 30px; padding: 27px 0; }
+    .svc-price { margin-top: 2px; padding: 15px 17px; }
+    .svc h3 { font-size: 19.5px; }
+    .svc p { font-size: 14px; max-width: 560px; }
+    .svc-list { grid-template-columns: 1fr 1fr; column-gap: 22px; }
+    .steps { grid-template-columns: repeat(4, 1fr); column-gap: 22px; }
+    .steps li { grid-template-columns: 1fr; border-top: 2px solid var(--ink); padding: 12px 0 0; }
+    .steps .s-num { grid-row: auto; margin-bottom: 4px; }
+    .cards { grid-template-columns: repeat(3, 1fr); }
+    .about { grid-template-columns: 250px minmax(0, 1fr); gap: 36px; }
+    .about-cv { grid-column: 2; }
+    .dock-tag { display: block; }
+    .dock .btn { flex: none; min-width: 250px; }
+    .portrait-frame { aspect-ratio: 3 / 4; }
+  }
+
+  @media (min-width: 1020px) {
+    .head-nav { display: flex; }
+  }
+
+  /* ── public web: draft marker ──────────────────────── */
+  .post-soon {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted);
+    letter-spacing: 0.01em;
+    align-self: flex-start;
+  }
+
+  /* ── public web: toast ─────────────────────────────── */
+  .toast {
+    position: fixed;
+    left: 50%;
+    bottom: calc(86px + env(safe-area-inset-bottom));
+    transform: translate(-50%, 14px);
+    z-index: 80;
+    max-width: min(92vw, 470px);
+    padding: 13px 17px;
+    border-radius: var(--r);
+    background: var(--accent-bg);
+    color: var(--accent-ink);
+    font-size: 13px;
+    line-height: 1.55;
+    text-align: center;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.2);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+  }
+  .toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+  /* ── public web: copied inquiry ────────────────────── */
+  .inquiry-out {
+    margin-top: 14px;
+    border-top: 1px solid var(--line-soft);
+    padding-top: 12px;
+  }
+  .inquiry-out[hidden] { display: none !important; }
+  .inquiry-out label {
+    display: block;
+    font-family: var(--font-label);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 7px;
+  }
+  .inquiry-out textarea { min-height: 132px; font-size: 12.5px; }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="kmark" viewBox="0 0 48 48">
+      <g fill="none" stroke="currentColor" stroke-linecap="square" stroke-linejoin="miter">
+        <rect x="4" y="4" width="40" height="40" rx="6" stroke-width="2.4" opacity="0.28"/>
+        <path d="M16 13 V35" stroke-width="3.8"/>
+        <path d="M32 13 L17.5 24 L32 35" stroke-width="3.8"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="#home">
+      <img class="brand-logo-img" src="konnec-logo.png" alt="Konnec">
+    </a>
+    <nav class="head-nav">
+      <a href="#home">Home</a>
+      <a href="#about" data-en="About">About</a>
+      <a href="#realestate" data-en="Real Estate">Real Estate</a>
+      <a href="#discover" data-en="Discover">Discover</a>
+      <a href="#journal" data-en="Journal">Journal</a>
+      <a href="#contact" data-en="Contact">Contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" id="lang-ko" aria-pressed="true">KO</button>
+      <button type="button" id="lang-en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ═══ HOME ═══════════════════════════════════════ -->
+  <section class="home" id="home">
+    <div class="hero">
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 48 48"><use href="#kmark"/></svg>
+      </div>
+      <div class="wrap hero-in">
+        <div class="eyebrow" data-en="Korea ↔ New York Bridge">Korea ↔ New York Bridge</div>
+        <h1 data-en="Two countries.<br>One person who<br>knows <em>both sides</em>.">두 나라 사이,<br>양쪽을 아는<br><em>한 사람</em>.</h1>
+        <p class="hero-sub" data-en="Real estate and settling in New York on one side. Korean brands finding their way onto a US shelf on the other. Konnec is the bridge between them.">
+          한쪽은 뉴욕의 집과 가게, 다른 쪽은 미국 진열대를 찾는 한국 브랜드.
+          Konnec은 그 사이를 잇는 다리입니다.
+        </p>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <nav class="index" aria-label="Konnec sections">
+        <a class="dir-row" href="#home">
+          <span class="dir-n">01</span>
+          <span class="dir-label">Home</span>
+          <span class="dir-ko" data-en="Brand overview">브랜드 메인</span>
+          <span class="dir-arw">↗</span>
+        </a>
+        <a class="dir-row" href="#about">
+          <span class="dir-n">02</span>
+          <span class="dir-label">About</span>
+          <span class="dir-ko" data-en="Who you are working with">대표 소개</span>
+          <span class="dir-arw">↗</span>
+        </a>
+        <a class="dir-row" href="#realestate">
+          <span class="dir-n">03</span>
+          <span class="dir-label">Real Estate</span>
+          <span class="dir-ko" data-en="Homes, rentals, buildings, businesses">주택·렌트·건물·사업체 매매</span>
+          <span class="dir-arw">↗</span>
+        </a>
+        <a class="dir-row" href="#discover">
+          <span class="dir-n">04</span>
+          <span class="dir-label">Discover</span>
+          <span class="dir-ko" data-en="Korean brands into the US market">세계의 좋은 제품과 브랜드</span>
+          <span class="dir-arw">↗</span>
+        </a>
+        <a class="dir-row" href="#journal">
+          <span class="dir-n">05</span>
+          <span class="dir-label">Journal</span>
+          <span class="dir-ko" data-en="Blog &amp; New York lifestyle">블로그 및 뉴욕 라이프스타일</span>
+          <span class="dir-arw">↗</span>
+        </a>
+        <div class="dir-subs">
+          <a class="dir-sub" href="#journal" data-jump="travel"><span class="sn">05.1</span><span data-en="New York travel &amp; landmarks">뉴욕 여행 및 관광명소</span></a>
+          <a class="dir-sub" href="#journal" data-jump="food"><span class="sn">05.2</span><span data-en="Food &amp; cafés">맛집 및 카페</span></a>
+          <a class="dir-sub" href="#journal" data-jump="style"><span class="sn">05.3</span><span data-en="Fashion, design &amp; shopping">패션·디자인·쇼핑</span></a>
+          <a class="dir-sub" href="#journal" data-jump="popup"><span class="sn">05.4</span><span data-en="Pop-ups &amp; new brands">팝업스토어 및 신생 브랜드</span></a>
+          <a class="dir-sub" href="#journal" data-jump="realestate"><span class="sn">05.5</span><span data-en="Real estate &amp; market research">부동산 및 시장조사</span></a>
+        </div>
+        <a class="dir-row" href="#contact">
+          <span class="dir-n">06</span>
+          <span class="dir-label">Contact</span>
+          <span class="dir-ko" data-en="Consultation &amp; business inquiries">고객 상담 및 사업 문의</span>
+          <span class="dir-arw">↗</span>
+        </a>
+      </nav>
+
+      <div class="pillars">
+        <a class="pil" href="#realestate">
+          <div class="pil-tag" data-en="Real Estate · Into New York">Real Estate · 뉴욕으로</div>
+          <h3 data-en="A home, a shop, a board interview">집과 가게, 그리고 보드 인터뷰</h3>
+          <p data-en="Co-op, condo, house, rental and commercial lease — plus dry cleaners, laundries, bagel shops, nail salons and hair salons, bought and sold.">
+            코옵·콘도·하우스·렌트·상업용 리스, 그리고 드라이클리너·런드리·베이글샵·
+            네일살롱·미용실의 매매까지. 중개 거래는 Promise Realty Group을 통해 진행합니다.
+          </p>
+          <div class="pil-keys">
+            <span data-en="Co-op · condo · house">코옵·콘도·하우스</span>
+            <span data-en="Rental · commercial lease">렌트·상업용 리스</span>
+            <span data-en="5 business types">사업체 5종</span>
+          </div>
+          <span class="pil-go" data-en="Real Estate →">부동산·정착 보기 →</span>
+        </a>
+        <a class="pil solid" href="#discover">
+          <div class="pil-tag" data-en="Discover · Into the US">Discover · 미국으로</div>
+          <h3 data-en="A route from a Korean factory to a US shelf">한국 공장에서 미국 진열대까지</h3>
+          <p data-en="Channel diagnosis, buyer matching, US-ready line sheets — and test selling with you on consignment or shared margin.">
+            판로 진단과 바이어 매칭, 미국향 라인시트. 그리고 위탁·공동 판매로
+            첫 배치를 함께 팔아봅니다.
+          </p>
+          <div class="pil-keys">
+            <span data-en="Channel match">판로 진단</span>
+            <span data-en="English pitch">영문 자료</span>
+            <span data-en="Consignment">위탁 판매</span>
+          </div>
+          <span class="pil-go" data-en="Discover →">브랜드 판로 보기 →</span>
+        </a>
+      </div>
+
+      <div class="bridge-line" data-en="Seoul — Queens — Long Island — Manhattan">Seoul — Queens — Long Island — Manhattan</div>
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT ══════════════════════════════════════ -->
+  <section class="sec" id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-head-top">
+          <span class="sec-kicker">02 / About</span>
+          <a class="to-top" href="#home" data-en="Index ↑">Index ↑</a>
+        </div>
+        <h2 class="sec-title" data-en="About<small>Yunhee (Zoe) Oh</small>">대표 소개<small data-en="Yunhee (Zoe) Oh">Yunhee (Zoe) Oh</small></h2>
+      </div>
+
+      <div class="about">
+        <figure class="portrait-frame">
+          <img src="zoe-profile.jpg" alt="Yunhee (Zoe) Oh">
+        </figure>
+
+        <div class="about-main">
+          <div class="about-name">Yunhee (Zoe) Oh</div>
+          <div class="about-role" data-en="Founder, Konnec · NY Licensed Real Estate Salesperson">Founder, Konnec · NY Licensed Real Estate Salesperson</div>
+          <p data-en="Hello, I'm Yunhee (Zoe) Oh, living and working here in New York. After graduating from university in New York (SVA Visual Design), I built hands-on experience across real estate, business planning, and branding—helping clients choose the right home, design their business, and shape their brand with a designer's eye.">
+            안녕하세요, 뉴욕에 살고 있는 오윤희입니다. 뉴욕에서 대학(SVA 시각디자인)을 졸업한 뒤, 다년간의 디자인 감각과 실무 경험을 바탕으로 집을 고르고 사업을 설계하며 브랜딩까지 다양한 경험을 쌓아왔습니다.
+          </p>
+          <p data-en="Based on everything I've learned on the ground, let's take every new step in New York together. I'll be right beside you to help every step of the way.">
+            제 경험을 바탕으로 뉴욕에서 새로이 시작하는 모든 걸음을 저와 함께 시작하시죠. 제가 옆에서 든든하게 도와드리겠습니다.
+          </p>
+        </div>
+
+        <div class="cv about-cv">
+          <div class="cv-group" data-en="Education">Education</div>
+          <div class="cv-item"><span class="yr">BFA</span><span data-en="School of Visual Arts — Visual Design, New York">School of Visual Arts — 시각디자인, 뉴욕</span></div>
+
+          <div class="cv-group" data-en="Real estate">Real estate</div>
+          <div class="cv-item"><span class="yr">2021—</span><span data-en="Promise Realty Group Inc. — residential &amp; commercial sales, Queens &amp; Long Island">Promise Realty Group Inc. — 퀸즈·롱아일랜드 주거·상업 매매</span></div>
+          <div class="cv-item"><span class="yr">—</span><span data-en="Co-op &amp; condo board packages, financial statements, board interviews">코옵·콘도 보드 패키지, 재무제표, 보드 인터뷰</span></div>
+
+          <div class="cv-group" data-en="Businesses sold">사업체 매매 — 취급 업종</div>
+          <div class="scope biz">
+            <span data-en="Dry cleaners">드라이클리너</span>
+            <span data-en="Laundromats">런드리</span>
+            <span data-en="Bagel shops">베이글샵</span>
+            <span data-en="Nail salons">네일살롱</span>
+            <span data-en="Hair &amp; beauty salons">미용실</span>
+          </div>
+          <div class="scope-caption" data-en="Handled end to end — valuation, goodwill, lease assignment, landlord consent and handover.">
+            가치 산정부터 권리금, 리스 어사인먼트, 집주인 승인, 인수인계까지 직접 다뤘습니다.
+          </div>
+
+          <div class="cv-group" data-en="Property types">부동산 — 취급 유형</div>
+          <div class="scope">
+            <span data-en="Co-ops">코옵</span>
+            <span data-en="Condos">콘도</span>
+            <span data-en="Houses">하우스</span>
+            <span data-en="Rentals">렌트</span>
+            <span data-en="Commercial leases">상업용 리스</span>
+          </div>
+
+          <div class="cv-group" data-en="Industry">Industry</div>
+          <div class="cv-item"><span class="yr">2023–24</span><span data-en="Kiss Products — US beauty industry, executive administration">Kiss Products — 미국 뷰티 업계, 임원 행정</span></div>
+          <div class="cv-item"><span class="yr">—</span><span data-en="Fashion industry — merchandising and brand work">패션 업계 — 머천다이징·브랜드 업무</span></div>
+          <div class="cv-item"><span class="yr">—</span><span data-en="Korean &amp; English · based on Long Island, New York">한국어·영어 · 뉴욕 롱아일랜드 거주</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ REAL ESTATE ════════════════════════════════ -->
+  <section class="sec" id="realestate">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-head-top">
+          <span class="sec-kicker">03 / Real Estate</span>
+          <a class="to-top" href="#home" data-en="Index ↑">Index ↑</a>
+        </div>
+        <h2 class="sec-title" data-en="Homes, rentals, buildings, businesses<small>Queens · Long Island · Manhattan</small>">주택 · 렌트 · 건물 · 사업체<small data-en="Queens · Long Island · Manhattan">Queens · Long Island · Manhattan</small></h2>
+        <p class="sec-sub" data-en="Houses, rentals, co-ops, condos and commercial space — and five kinds of small business, bought and sold on the ground in Queens and Long Island.">
+          주택·렌트·코옵·콘도·상업용 공간, 그리고 다섯 가지 사업체. 퀸즈·롱아일랜드에서 직접
+          매매해 온 범위입니다.
+        </p>
+      </div>
+
+      <div class="scope-bar">
+        <div class="scope-row">
+          <span class="scope-cap" data-en="Businesses sold">사업체 · 매매</span>
+          <div class="scope biz">
+            <span data-en="Dry cleaners">드라이클리너</span>
+            <span data-en="Laundromats">런드리</span>
+            <span data-en="Bagel shops">베이글샵</span>
+            <span data-en="Nail salons">네일살롱</span>
+            <span data-en="Hair &amp; beauty salons">미용실</span>
+          </div>
+        </div>
+        <div class="scope-row">
+          <span class="scope-cap" data-en="Residential &amp; commercial">주거 · 상업</span>
+          <div class="scope">
+            <span data-en="Co-ops">코옵</span>
+            <span data-en="Condos">콘도</span>
+            <span data-en="Houses">하우스</span>
+            <span data-en="Rentals">렌트</span>
+            <span data-en="Commercial leases">상업용 리스</span>
+          </div>
+        </div>
+      </div>
+
+      <article class="svc">
+        <div class="svc-num">01</div>
+        <div class="svc-main">
+          <div class="svc-kicker" data-en="Board package">Board package</div>
+          <h3 data-en="Co-op &amp; condo board package review + interview prep">코옵·콘도 보드 서류 리뷰 &amp; 인터뷰 대비</h3>
+          <p data-en="What a board actually reads is not a polished letter — it is the numbers and whether they agree with each other. We rebuild the package and rehearse the questions that come at the interview.">
+            보드가 실제로 보는 것은 화려한 추천서가 아니라 숫자와 그 숫자들의 일관성입니다.
+            서류를 처음부터 다시 세우고, 인터뷰에서 나올 질문을 미리 맞춰봅니다.
+          </p>
+          <ul class="svc-list">
+            <li data-en="REBNY financial statement — assets, liabilities, reserves">REBNY 재무제표 정리·검토 (자산·부채·유동성)</li>
+            <li data-en="Bank, employment and tax-return cross-check">은행·고용·세금보고 수치 교차 확인</li>
+            <li data-en="Reference letters — tone, order, what to leave out">추천서 톤·순서·빼야 할 문장 정리</li>
+            <li data-en="Board interview questions and a full rehearsal">보드 인터뷰 예상 질문과 답변 리허설</li>
+          </ul>
+        </div>
+        <div class="svc-price">
+          <span class="price">$395</span>
+          <span class="price-note" data-en="Document review. Full package preparation $795–$1,195+">서류 리뷰 기준. 풀 패키지 준비 $795–$1,195+</span>
+        </div>
+      </article>
+
+      <article class="svc">
+        <div class="svc-num">02</div>
+        <div class="svc-main">
+          <div class="svc-kicker" data-en="Settlement advisory">Settlement advisory</div>
+          <h3 data-en="Queens &amp; Long Island — schools, corridors, 1:1 advisory">퀸즈·롱아일랜드 정착·학군·상권 1:1 자문</h3>
+          <p data-en="The same budget buys very different lives in Herricks, Great Neck, Bayside and Flushing. We put the neighborhoods side by side and build a route you can act on.">
+            같은 예산이라도 헤릭스·그레이트넥·베이사이드·플러싱에서 사는 삶은 전혀 다릅니다.
+            동네를 나란히 놓고 비교해, 실제로 움직일 수 있는 순서로 정리합니다.
+          </p>
+          <ul class="svc-list">
+            <li data-en="School district and commute comparison by budget">예산별 학군·통근 시간 비교</li>
+            <li data-en="Shortlist of neighborhoods, with the trade-offs named">동네 후보 압축과 각각의 손익</li>
+            <li data-en="Retail corridor research — footfall, competition, rents">상권 리서치 (유동인구·경쟁 매장·임대 시세)</li>
+            <li data-en="First-90-days setup: bank, insurance, car, school">첫 3개월 세팅 (은행·보험·차량·학교)</li>
+          </ul>
+        </div>
+        <div class="svc-price">
+          <span class="price">$250–$500</span>
+          <span class="price-note" data-en="Per case. Credited against a package.">건당. 패키지 전환 시 차감</span>
+        </div>
+      </article>
+
+      <article class="svc">
+        <div class="svc-num">03</div>
+        <div class="svc-main">
+          <div class="svc-kicker" data-en="In partnership with Promise Realty Group">With Promise Realty Group</div>
+          <h3 data-en="Business, building and lease — purchase or assignment">사업체·건물·리스 매매 및 인수</h3>
+          <p data-en="Dry cleaners, laundries, bagel shops, nail salons and hair salons — plus the buildings and leases around them. What is really being sold is the lease, the goodwill and the landlord's approval, so that is what we read first.">
+            드라이클리너·런드리·베이글샵·네일살롱·미용실, 그리고 그 건물과 리스까지.
+            실제로 사고파는 것은 리스와 권리금, 집주인의 승인입니다. 그래서 그 세 가지를 가장 먼저 봅니다.
+          </p>
+          <ul class="svc-list">
+            <li data-en="Real listings, goodwill and lease terms reviewed">실제 매물·권리금·리스 조건 검토</li>
+            <li data-en="Lease assignment, landlord consent, security deposit">리스 어사인먼트·집주인 승인·보증금 조건</li>
+            <li data-en="Sales, cost and staffing due-diligence points">매출·비용·직원 구조 실사 포인트</li>
+            <li data-en="Equipment, contract and COI checks in a live shop">영업 중인 매장의 장비·계약·COI 확인</li>
+            <li data-en="Co-op, condo, house, rental and commercial lease deals through the brokerage">코옵·콘도·하우스·렌트·상업용 리스 거래 (브로커리지 경유)</li>
+            <li data-en="Handover: staff, suppliers, licences, signage">인수인계 — 직원·거래처·라이선스·간판</li>
+          </ul>
+        </div>
+        <div class="svc-price">
+          <span class="price" data-en="Commission">성사 커미션</span>
+          <span class="price-note" data-en="Per NY brokerage rules. Varies with the deal.">뉴욕 중개 규정 준수. 매물 조건에 따라 상이</span>
+        </div>
+      </article>
+
+      <div class="note">
+        <b data-en="How this is separated">라이선스 구분 안내</b>
+        <span data-en="Any real estate or lease transaction that carries a brokerage commission is handled through the affiliated brokerage, Promise Realty Group. Document preparation, market research and settlement roadmaps are provided as Konnec consulting, and are quoted separately. Konnec does not provide legal or tax advice.">
+          중개 커미션이 발생하는 부동산·리스 거래는 소속 브로커리지(Promise Realty Group)를 통해 진행되며,
+          서류 정리·상권 리서치·정착 로드맵은 Konnec 컨설팅으로 구분해 안내드립니다.
+          Konnec은 법률·세무 자문을 제공하지 않습니다.
+        </span>
+      </div>
+
+      <div style="margin-top:20px;">
+        <a class="btn" href="#contact"><span data-en="Ask about real estate">부동산 상담 문의</span><span class="arw">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ DISCOVER ═══════════════════════════════════ -->
+  <section class="sec" id="discover">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-head-top">
+          <span class="sec-kicker">04 / Discover</span>
+          <a class="to-top" href="#home" data-en="Index ↑">Index ↑</a>
+        </div>
+        <h2 class="sec-title" data-en="Good products, and the route to a shelf<small>Korean makers → US retail</small>">세계의 좋은 제품과 브랜드<small data-en="Korean makers → US retail">한국 중소기업 → 미국 유통</small></h2>
+        <p class="sec-sub" data-en="For Korean makers who can produce but have no route to a US shelf. We find the channel, fix the English pitch, and test-sell the first batch with you.">
+          만들 줄은 아는데 미국 진열대까지 갈 길이 없는 브랜드를 위한 자리입니다.
+          채널을 찾고, 영문 자료를 다듬고, 첫 배치는 함께 팔아봅니다.
+        </p>
+      </div>
+
+      <article class="svc">
+        <div class="svc-num">01</div>
+        <div class="svc-main">
+          <div class="svc-kicker" data-en="Route &amp; buyers">Route &amp; buyers</div>
+          <h3 data-en="US channel diagnosis &amp; buyer matching">미국 판로 진단 · 바이어·채널 매칭</h3>
+          <p data-en="Amazon is not a route for everything, and one boutique order is not a business. We start from your price, MOQ and margin, then choose the channels that can carry them.">
+            아마존이 모든 제품의 답은 아니고, 부티크 한 곳의 주문은 사업이 아닙니다.
+            가격·최소 주문량(MOQ)·마진에서 출발해, 그 숫자를 감당할 수 있는 채널만 고릅니다.
+          </p>
+          <ul class="svc-list">
+            <li data-en="Route comparison: beauty supply B2B, salons, boutiques, Korean retail, Amazon/DTC">판로 비교 — 뷰티 서플라이 B2B·살롱·부티크·한인 리테일·아마존/DTC</li>
+            <li data-en="Buyer and category-manager list, built by hand">바이어·담당자 리스트 직접 조사</li>
+            <li data-en="Entry terms: MOQ, wholesale margin, slotting, returns">진입 조건 (MOQ·도매 마진·진열비·반품)</li>
+            <li data-en="The one channel to test first, and why">가장 먼저 테스트할 채널 한 곳과 그 이유</li>
+          </ul>
+        </div>
+        <div class="svc-price">
+          <span class="price" data-en="Quoted">프로젝트 견적</span>
+          <span class="price-note" data-en="Based on number of channels and SKUs.">채널 수·SKU 수 기준 산정</span>
+        </div>
+      </article>
+
+      <article class="svc">
+        <div class="svc-num">02</div>
+        <div class="svc-main">
+          <div class="svc-kicker" data-en="Packaging &amp; pitch">Packaging &amp; pitch</div>
+          <h3 data-en="US-ready packaging and English pitch materials">미국향 패키지 · 영문 피칭 자료 리뉴얼</h3>
+          <p data-en="A US buyer decides in about ninety seconds with a line sheet and a price. We build those — with a visual design background and the eye of someone who has sat inside a US beauty company.">
+            미국 바이어는 라인시트와 가격표를 보고 90초 안에 판단합니다. 그 90초를 만드는 자료를
+            디자인 전공과 미국 뷰티 기업 근무 경력으로 직접 만듭니다.
+          </p>
+          <ul class="svc-list">
+            <li data-en="One-page line sheet: SKU, size, case pack, wholesale price">영문 라인시트 (SKU·용량·케이스·도매가)</li>
+            <li data-en="Retail-ready pricing and margin table">리테일 기준 가격·마진 표</li>
+            <li data-en="Product copy and claims tone for a US buyer">제품 소개 문안과 표현 톤</li>
+            <li data-en="Label and ingredient display points to check before printing">인쇄 전 확인할 라벨·성분 표기 항목</li>
+          </ul>
+        </div>
+        <div class="svc-price">
+          <span class="price" data-en="Quoted">프로젝트 견적</span>
+          <span class="price-note" data-en="Based on SKU count and material scope.">SKU 수·자료 범위 기준 산정</span>
+        </div>
+      </article>
+
+      <article class="svc">
+        <div class="svc-num">03</div>
+        <div class="svc-main">
+          <div class="svc-kicker" data-en="Selling alongside">Selling alongside</div>
+          <h3 data-en="First test sales — consignment and joint selling">초기 테스트 판매 · 위탁 / 공동 판매</h3>
+          <p data-en="This is the part most consultants stop before. We put a small batch on real shelves in Queens and New York — salons, boutiques, local markets — and watch what actually sells before you commit inventory.">
+            대부분의 컨설턴트가 멈추는 지점이 여기입니다. 퀸즈·뉴욕의 실제 매장(살롱·부티크·로컬 마켓)에
+            소량을 올려 팔아보고, 재고를 크게 잡기 전에 무엇이 팔리는지 확인합니다.
+          </p>
+          <ul class="svc-list">
+            <li data-en="Small test batch placed with local retail partners">로컬 리테일 파트너와 소량 테스트 진열</li>
+            <li data-en="Consignment — you keep the stock, we place and manage it">위탁 판매 — 재고는 브랜드에, 진열·관리는 Konnec이</li>
+            <li data-en="Joint selling — margin shared on what actually sells">공동 판매 — 실제 판매분에 대한 마진 분배</li>
+            <li data-en="Sell-through report and the next order, sized to data">판매 결과 리포트와 데이터에 맞춘 다음 주문량</li>
+          </ul>
+        </div>
+        <div class="svc-price">
+          <span class="price" data-en="Margin / fee">위탁·공동 판매</span>
+          <span class="price-note" data-en="Margin share or success fee, agreed per product and channel.">마진 분배 또는 성사 수수료 — 제품·채널별 협의</span>
+        </div>
+      </article>
+
+      <div class="step-label" style="margin-top:24px;"><span class="n">Flow</span> <span data-en="How a project runs">진행 순서</span></div>
+      <ol class="steps">
+        <li>
+          <span class="s-num">01</span>
+          <b data-en="Product &amp; numbers">제품·숫자 확인</b>
+          <span class="s-txt" data-en="Price, MOQ, margin, capacity — what you can actually ship.">가격·MOQ·마진·생산 가능 물량부터.</span>
+        </li>
+        <li>
+          <span class="s-num">02</span>
+          <b data-en="Route diagnosis">판로 진단</b>
+          <span class="s-txt" data-en="Channel shortlist and the buyer list that goes with it.">채널 후보 압축과 그에 맞는 바이어 리스트.</span>
+        </li>
+        <li>
+          <span class="s-num">03</span>
+          <b data-en="English materials &amp; samples">영문 자료·샘플</b>
+          <span class="s-txt" data-en="Line sheet, pricing, samples ready to hand over.">라인시트·가격표·샘플을 바로 건넬 수 있게.</span>
+        </li>
+        <li>
+          <span class="s-num">04</span>
+          <b data-en="Test sell &amp; feedback">테스트 판매·피드백</b>
+          <span class="s-txt" data-en="Sell a small batch, read the numbers, size the real order.">소량 판매 후 숫자를 읽고 실제 주문량 결정.</span>
+        </li>
+      </ol>
+
+      <div class="note">
+        <b data-en="What Konnec is not">미리 말씀드리는 경계</b>
+        <span data-en="Konnec is not a customs broker, a 3PL or a law firm. Import filings, FDA registration, product liability insurance and label compliance are handled by licensed specialists we can introduce you to — the consulting fee covers the route, the materials and the selling.">
+          Konnec은 통관 대행사·물류 창고·법무법인이 아닙니다. 수입 신고, FDA 등록, 제품 배상 책임 보험,
+          라벨 규정 검토는 전문 업체를 연결해 드리는 영역이며, 컨설팅 비용은 판로·자료·판매에 대한 것입니다.
+        </span>
+      </div>
+
+      <div class="ship-cta">
+        <div>
+          <b data-en="Line sheet &amp; sample inquiry">입점·샘플 문의</b>
+          <span data-en="Send a line sheet and a sample first. You will get back a shortlist of channels that can carry your MOQ, and an honest answer on whether a test batch is worth it.">라인시트와 샘플을 먼저 보내주세요. 감당 가능한 MOQ를 받아줄 채널 후보와,
+            테스트 배치가 실제로 의미가 있는지 솔직하게 회신드립니다.</span>
+        </div>
+        <a class="btn" href="#contact" data-preset="contact_brand"><span data-en="Send a line sheet &amp; sample">입점·샘플 문의</span><span class="arw">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ JOURNAL ════════════════════════════════════ -->
+  <section class="sec" id="journal">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-head-top">
+          <span class="sec-kicker">05 / Journal</span>
+          <a class="to-top" href="#home" data-en="Index ↑">Index ↑</a>
+        </div>
+        <h2 class="sec-title" data-en="Blog &amp; New York lifestyle<small>Notes from Queens, Manhattan and the shops between</small>">블로그 · 뉴욕 라이프스타일<small data-en="Notes from Queens, Manhattan and the shops between">퀸즈와 맨해튼 사이에서 쓴 기록</small></h2>
+        <p class="sec-sub" data-en="Five categories, written from the street rather than the search engine.">
+          다섯 갈래로 씁니다. 검색이 아니라 골목에서 본 것들입니다.
+        </p>
+      </div>
+
+      <div class="tabs-wrap">
+        <div class="tabs" role="group" aria-label="Journal categories">
+          <button class="tab" type="button" data-filter="all" aria-pressed="true" data-en="All">전체</button>
+          <button class="tab" type="button" data-filter="travel" aria-pressed="false" data-en="Travel &amp; landmarks">뉴욕 여행 및 관광명소</button>
+          <button class="tab" type="button" data-filter="food" aria-pressed="false" data-en="Food &amp; cafés">맛집 및 카페</button>
+          <button class="tab" type="button" data-filter="style" aria-pressed="false" data-en="Fashion &amp; shopping">패션·디자인·쇼핑</button>
+          <button class="tab" type="button" data-filter="popup" aria-pressed="false" data-en="Pop-ups &amp; new brands">팝업스토어 및 신생 브랜드</button>
+          <button class="tab" type="button" data-filter="realestate" aria-pressed="false" data-en="Real estate &amp; market">부동산 및 시장조사</button>
+        </div>
+      </div>
+
+      <div class="cards" id="journal-cards">
+        <article class="post" data-cat="travel">
+          <div class="post-meta"><span data-en="Travel">여행</span><span class="draft" data-en="Draft">초안</span></div>
+          <h3 data-en="Manhattan in a day from Mineola — first train, last train">LIRR로 다녀오는 맨해튼 당일치기, 마이놀라 기준 첫차와 막차</h3>
+          <p data-en="The route we actually walked in December with two kids — when a weekly pass pays off, and how not to miss the last train home.">
+            아이 둘과 12월에 다녀온 실제 동선. 주간권이 이득인 날과 아닌 날, 그리고 막차를 놓치지 않는 법.
+          </p>
+          <span class="post-soon" data-en="Coming soon">발행 예정</span>
+        </article>
+
+        <article class="post" data-cat="travel">
+          <div class="post-meta"><span data-en="Travel">여행</span><span class="draft" data-en="Draft">초안</span></div>
+          <h3 data-en="Five free things to do in New York in December">12월 뉴욕, 돈 안 들이고 가는 곳 다섯</h3>
+          <p data-en="Resident discounts, free admission days, and the places that only need a reservation. How we kept just three paid sights.">
+            주민 할인, 무료 입장일, 예약만 하면 되는 곳들. 유료 명소는 딱 세 곳만 남기는 기준.
+          </p>
+          <span class="post-soon" data-en="Coming soon">발행 예정</span>
+        </article>
+
+        <article class="post" data-cat="food">
+          <div class="post-meta"><span data-en="Food &amp; cafés">맛집·카페</span><span class="draft" data-en="Draft">초안</span></div>
+          <h3 data-en="Three proper lunches in Flushing for $12">플러싱 점심, 12달러로 제대로 먹는 세 곳</h3>
+          <p data-en="Where the neighborhood eats, not the tour groups. Know the queue time and the one dish to order.">
+            관광객이 아니라 동네 사람이 가는 곳. 줄 서는 시간과 메뉴 하나만 알면 됩니다.
+          </p>
+          <span class="post-soon" data-en="Coming soon">발행 예정</span>
+        </article>
+
+        <article class="post" data-cat="food">
+          <div class="post-meta"><span data-en="Food &amp; cafés">맛집·카페</span><span class="draft" data-en="Draft">초안</span></div>
+          <h3 data-en="Queens cafés where you can sit with a laptop">노트북 들고 앉아 있기 좋은 퀸즈 카페</h3>
+          <p data-en="Outlets, wifi, and no side-eye for staying. A few near Broadway and in Bayside.">
+            콘센트, 와이파이, 오래 앉아 있어도 눈치 없는 곳. 브로드웨이 쪽과 베이사이드 쪽.
+          </p>
+          <span class="post-soon" data-en="Coming soon">발행 예정</span>
+        </article>
+
+        <article class="post" data-cat="style">
+          <div class="post-meta"><span data-en="Fashion &amp; shopping">패션·쇼핑</span><span class="draft" data-en="Draft">초안</span></div>
+          <h3 data-en="The three seconds a New York boutique buyer gives your product">뉴욕 부티크 바이어가 매장에서 보는 3초</h3>
+          <p data-en="A designer's read of the shelf — why one product gets picked up and the next one does not.">
+            디자인 전공자의 눈으로 본 진열대. 왜 어떤 제품은 집히고 어떤 제품은 안 집히는지.
+          </p>
+          <span class="post-soon" data-en="Coming soon">발행 예정</span>
+        </article>
+
+        <article class="post" data-cat="popup">
+          <div class="post-meta"><span data-en="Pop-ups">팝업·신생</span><span class="draft" data-en="Draft">초안</span></div>
+          <h3 data-en="A four-week SoHo pop-up: the hidden costs before you sign">소호 4주 팝업, 계약 전에 확인할 숨은 비용</h3>
+          <p data-en="Beyond rent: COI, sales tax, restoration clauses, staffing. What belongs in the budget sheet.">
+            렌트비 말고도 COI, 세일즈택스, 철거 조건, 인력. 예산표에 꼭 넣어야 하는 항목.
+          </p>
+          <span class="post-soon" data-en="Coming soon">발행 예정</span>
+        </article>
+
+        <article class="post" data-cat="popup">
+          <div class="post-meta"><span data-en="Pop-ups">팝업·신생</span><span class="draft" data-en="Draft">초안</span></div>
+          <h3 data-en="A Korean brand's first shelf in a US store">한국 신생 브랜드가 미국 매장에 처음 들어갈 때</h3>
+          <p data-en="One line sheet, case packs, returns. The paperwork that makes a first order is simpler than it looks.">
+            라인시트 한 장, 케이스 단위, 반품 조건. 첫 주문을 만드는 서류는 생각보다 단순합니다.
+          </p>
+          <span class="post-soon" data-en="Coming soon">발행 예정</span>
+        </article>
+
+        <article class="post" data-cat="realestate">
+          <div class="post-meta"><span data-en="Real estate">부동산</span><span class="draft" data-en="Draft">초안</span></div>
+          <h3 data-en="Co-op board packages: three things Korean buyers miss most">뉴욕 코옵 보드 서류, 한국인 바이어가 가장 많이 놓치는 3가지</h3>
+          <p data-en="Korean bank statements, gift letters from family, and the reserve line a board reads first.">
+            한국 계좌 잔고와 가족 증여 확인서, 보드가 가장 먼저 보는 유동성 항목.
+          </p>
+          <span class="post-soon" data-en="Coming soon">발행 예정</span>
+        </article>
+
+        <article class="post" data-cat="realestate">
+          <div class="post-meta"><span data-en="Real estate">부동산</span><span class="draft" data-en="Draft">초안</span></div>
+          <h3 data-en="Before buying a Queens business: lease and goodwill checklist">퀸즈 스몰비즈니스 인수 전 꼭 보는 리스·권리금 체크리스트</h3>
+          <p data-en="What to ask for before the deposit moves — assignment, consent, remaining term, equipment.">
+            보증금이 오가기 전에 확인할 어사인먼트·집주인 승인·잔여 기간·장비 목록.
+          </p>
+          <span class="post-soon" data-en="Coming soon">발행 예정</span>
+        </article>
+      </div>
+
+      <div class="journal-foot">
+        <span data-en="Starter drafts — none of these are published yet.">아직 발행 전인 초안 목록입니다.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ════════════════════════════════════ -->
+  <section class="sec" id="contact" style="border-bottom:0;">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-head-top">
+          <span class="sec-kicker">06 / Contact</span>
+          <a class="to-top" href="#home" data-en="Index ↑">Index ↑</a>
+        </div>
+        <h2 class="sec-title" data-en="Consultation &amp; business inquiries">고객 상담 및 사업 문의</h2>
+        <p class="sec-sub" data-en="Two doors. Pick the one you are standing at, leave a line about your case, and you will hear back in order.">
+          두 개의 문입니다. 서 있는 쪽을 고르고 상황을 한 줄 남겨주시면, 순서대로 답변드립니다.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div>
+          <div class="step-label"><span class="n">01</span> <span data-en="What is this about">문의 유형</span></div>
+          <div class="choices" role="group" aria-label="Inquiry type">
+            <button class="choice" type="button" data-key="contact_realestate" data-excl="contact" aria-pressed="false">
+              <span class="c-no">A</span>
+              <span class="choice-txt">
+                <strong data-en="Real estate &amp; settling">부동산 · 정착 상담</strong>
+                <small data-en="Board · schools · buy or lease a business">보드 · 학군 · 사업체 매매·리스</small>
+              </span>
+              <span class="box" aria-hidden="true"></span>
+            </button>
+            <button class="choice" type="button" data-key="contact_brand" data-excl="contact" aria-pressed="false">
+              <span class="c-no">B</span>
+              <span class="choice-txt">
+                <strong data-en="Brand entry &amp; selling">브랜드 입점 · 판매 문의</strong>
+                <small data-en="Route · English pitch · consignment">판로 · 영문 자료 · 위탁 판매</small>
+              </span>
+              <span class="box" aria-hidden="true"></span>
+            </button>
+          </div>
+
+          <div class="c-panel" data-panel="realestate" hidden>
+            <div class="c-panel-head">
+              <b data-en="Before we talk — real estate">상담 전 준비 — 부동산</b>
+              <span class="c-count" data-count="realestate">0 / 3</span>
+            </div>
+            <button class="chk" type="button" data-key="re_timeline" aria-pressed="false">
+              <span class="box" aria-hidden="true"></span>
+              <span class="chk-txt" data-en="I plan to move within 3–6 months.">3~6개월 안에 실제로 움직일 계획이 있다.</span>
+            </button>
+            <button class="chk" type="button" data-key="re_budget" aria-pressed="false">
+              <span class="box" aria-hidden="true"></span>
+              <span class="chk-txt" data-en="I have a budget number — down payment or goodwill.">예산 범위(다운페이먼트 또는 권리금)를 숫자로 정했다.</span>
+            </button>
+            <button class="chk" type="button" data-key="re_docs" aria-pressed="false">
+              <span class="box" aria-hidden="true"></span>
+              <span class="chk-txt" data-en="I can pull up tax returns and bank statements.">세금보고·은행 서류를 바로 꺼낼 수 있다.</span>
+            </button>
+          </div>
+
+          <div class="c-panel" data-panel="brand" hidden>
+            <div class="c-panel-head">
+              <b data-en="Before we talk — brand">상담 전 준비 — 브랜드</b>
+              <span class="c-count" data-count="brand">0 / 3</span>
+            </div>
+            <button class="chk" type="button" data-key="br_product" aria-pressed="false">
+              <span class="box" aria-hidden="true"></span>
+              <span class="chk-txt" data-en="I have a finished product I can re-order.">미국에 소개할 완성된 제품이 있다.</span>
+            </button>
+            <button class="chk" type="button" data-key="br_price" aria-pressed="false">
+              <span class="box" aria-hidden="true"></span>
+              <span class="chk-txt" data-en="I know my wholesale price and MOQ.">도매가와 MOQ를 숫자로 알고 있다.</span>
+            </button>
+            <button class="chk" type="button" data-key="br_channel" aria-pressed="false">
+              <span class="box" aria-hidden="true"></span>
+              <span class="chk-txt" data-en="I have at least one target channel in mind.">목표 채널이 하나는 떠오른다.</span>
+            </button>
+          </div>
+
+          <div class="field">
+            <label for="note" data-en="In one line">한 줄로 남겨주세요</label>
+            <textarea id="note" maxlength="400" data-ph-ko="예: 퀸즈에서 카페를 인수하려고 합니다. 9월쯤 한국에서 옵니다." data-ph-en="For example: taking over a café in Queens, arriving from Korea in September." placeholder="예: 퀸즈에서 카페를 인수하려고 합니다. 9월쯤 한국에서 옵니다."></textarea>
+          </div>
+
+          <div class="contact-cta">
+            <button class="btn" type="button" id="send-inquiry"><span data-en="Send my inquiry">문의 보내기</span><span class="arw">→</span></button>
+            <span class="save-note" data-en="Your note stays on this device.">남긴 내용은 이 기기에만 저장됩니다.</span>
+          </div>
+
+          <div class="inquiry-out" id="inquiry-out" hidden>
+            <label for="inquiry-text" data-en="Your inquiry — copy it">문의 내용 — 직접 복사해 주세요</label>
+            <textarea id="inquiry-text" readonly></textarea>
+          </div>
+        </div>
+
+        <div class="contact-info">
+          <div class="ci-row">
+            <b data-en="Base">거점</b>
+            <span data-en="New York · Queens, Manhattan and Long Island">뉴욕 · 퀸즈 · 맨해튼 · 롱아일랜드</span>
+          </div>
+          <div class="ci-row">
+            <b data-en="Language">언어</b>
+            <span data-en="Korean and English — calls, documents and board interviews">한국어·영어 — 통화, 서류, 보드 인터뷰</span>
+          </div>
+          <div class="ci-row">
+            <b data-en="Hours">시간</b>
+            <span data-en="New York time (ET). Messages are answered in the order they arrive.">뉴욕 시간(ET). 남겨주신 순서대로 답변드립니다.</span>
+          </div>
+          <div class="ci-row">
+            <b data-en="Licence">자격</b>
+            <span data-en="NY Licensed Real Estate Salesperson · affiliated with Promise Realty Group Inc.">NY Licensed Real Estate Salesperson · Promise Realty Group Inc. 연계</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <img class="brand-logo-img" src="konnec-logo.png" alt="Konnec">
+    </div>
+    <div class="foot-lines">
+      <div><b data-en="Korea ↔ New York Bridge">Korea ↔ New York Bridge</b></div>
+      <div data-en="Real estate &amp; settlement · Korean brands into the US market">부동산·정착 · 한국 브랜드 미국 판로</div>
+      <div data-en="Yunhee (Zoe) Oh · NY Licensed Real Estate Salesperson">Yunhee (Zoe) Oh · NY Licensed Real Estate Salesperson</div>
+      <div data-en="Real estate and lease transactions are handled through Promise Realty Group Inc.">부동산·리스 거래는 Promise Realty Group Inc.를 통해 진행됩니다.</div>
+    </div>
+    <div class="foot-legal" data-en="© 2026 Konnec. Consulting and brokerage are quoted and invoiced separately. Konnec does not provide legal or tax advice.">
+      © 2026 Konnec. 컨설팅과 중개는 각각 별도로 견적·청구됩니다. Konnec은 법률·세무 자문을 제공하지 않습니다.
+    </div>
+  </div>
+</footer>
+
+<div class="dock">
+  <div class="wrap dock-in">
+    <span class="dock-tag" data-en="Real estate or a brand?">부동산인가요, 브랜드인가요</span>
+    <a class="btn" href="#contact"><span data-en="Get in touch">상담 문의</span><span class="arw">→</span></a>
+    <a class="btn ghost" href="#home"><span data-en="Index">Index</span></a>
+  </div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  var LS = window.localStorage;
+
+  function read(key) {
+    try { return LS.getItem(key); } catch (e) { return null; }
+  }
+  function write(key, val) {
+    try { LS.setItem(key, val); } catch (e) {}
+  }
+  function isOn(el) { return el.getAttribute("aria-pressed") === "true"; }
+
+  /* ── toggles (saved per key) ──────────────────────── */
+  var toggles = Array.prototype.slice.call(document.querySelectorAll("[data-key]"));
+
+  function paintPanels() {
+    var re = document.querySelector('[data-key="contact_realestate"]');
+    var br = document.querySelector('[data-key="contact_brand"]');
+    document.querySelector('[data-panel="realestate"]').hidden = !isOn(re);
+    document.querySelector('[data-panel="brand"]').hidden = !isOn(br);
+    paintCount("realestate");
+    paintCount("brand");
+  }
+
+  function paintCount(name) {
+    var panel = document.querySelector('[data-panel="' + name + '"]');
+    var out = document.querySelector('[data-count="' + name + '"]');
+    if (!panel || !out) return;
+    var items = Array.prototype.slice.call(panel.querySelectorAll(".chk"));
+    var done = items.filter(isOn).length;
+    out.textContent = done + " / " + items.length;
+  }
+
+  toggles.forEach(function (el) {
+    var key = el.getAttribute("data-key");
+    if (read(key) === "1") el.setAttribute("aria-pressed", "true");
+    el.addEventListener("click", function () {
+      var excl = el.getAttribute("data-excl");
+      var next = !isOn(el);
+      el.setAttribute("aria-pressed", next ? "true" : "false");
+      write(key, next ? "1" : "0");
+      if (excl && next) {
+        toggles.forEach(function (other) {
+          if (other !== el && other.getAttribute("data-excl") === excl && isOn(other)) {
+            other.setAttribute("aria-pressed", "false");
+            write(other.getAttribute("data-key"), "0");
+          }
+        });
+      }
+      paintPanels();
+    });
+  });
+  paintPanels();
+
+  /* ── inquiry note ─────────────────────────────────── */
+  var note = document.getElementById("note");
+  var savedNote = read("contact_note");
+  if (savedNote) note.value = savedNote;
+  note.addEventListener("input", function () { write("contact_note", note.value); });
+
+  /* ── journal filter ───────────────────────────────── */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll("[data-filter]"));
+  var posts = Array.prototype.slice.call(document.querySelectorAll(".post"));
+  var currentFilter = "all";
+
+  function applyFilter(f) {
+    currentFilter = f;
+    tabs.forEach(function (t) {
+      t.setAttribute("aria-pressed", t.getAttribute("data-filter") === f ? "true" : "false");
+    });
+    posts.forEach(function (p) {
+      p.hidden = !(f === "all" || p.getAttribute("data-cat") === f);
+    });
+  }
+
+  tabs.forEach(function (t) {
+    t.addEventListener("click", function () { applyFilter(t.getAttribute("data-filter")); });
+  });
+
+  Array.prototype.slice.call(document.querySelectorAll("[data-jump]")).forEach(function (link) {
+    link.addEventListener("click", function () {
+      applyFilter(link.getAttribute("data-jump"));
+    });
+  });
+
+  /* ── KO / EN ──────────────────────────────────────── */
+  var i18n = Array.prototype.slice.call(document.querySelectorAll("[data-en]"));
+  i18n.forEach(function (el) { el.setAttribute("data-ko", el.innerHTML); });
+
+  var btnKo = document.getElementById("lang-ko");
+  var btnEn = document.getElementById("lang-en");
+  var phKo = note.getAttribute("data-ph-ko");
+  var phEn = note.getAttribute("data-ph-en");
+
+  function setLang(lang) {
+    var en = lang === "en";
+    i18n.forEach(function (el) {
+      el.innerHTML = en ? el.getAttribute("data-en") : el.getAttribute("data-ko");
+    });
+    document.documentElement.lang = en ? "en" : "ko";
+    btnKo.setAttribute("aria-pressed", en ? "false" : "true");
+    btnEn.setAttribute("aria-pressed", en ? "true" : "false");
+    note.setAttribute("placeholder", en ? phEn : phKo);
+    paintPanels();
+    try { sessionStorage.setItem("konnec_lang", lang); } catch (e) {}
+  }
+
+  btnKo.addEventListener("click", function () { setLang("ko"); });
+  btnEn.addEventListener("click", function () { setLang("en"); });
+
+  var savedLang = null;
+  try { savedLang = sessionStorage.getItem("konnec_lang"); } catch (e) {}
+  if (savedLang === "en") setLang("en");
+
+  /* ── public web: button handoff ───────────────────── */
+  /* Set CONTACT_EMAIL to a business address (for example "hello@konnecny.com")
+     and the inquiry button opens a mail draft instead of copying the text. */
+  var CONTACT_EMAIL = "";
+
+  function t(ko, en) { return document.documentElement.lang === "en" ? en : ko; }
+
+  var toastEl = document.createElement("div");
+  toastEl.className = "toast";
+  toastEl.setAttribute("role", "status");
+  toastEl.setAttribute("aria-live", "polite");
+  document.body.appendChild(toastEl);
+  var toastTimer = null;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add("on");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove("on"); }, 4200);
+  }
+
+  /* links that preselect an inquiry type (the sample inquiry CTA) */
+  function chooseOne(el) {
+    var excl = el.getAttribute("data-excl");
+    toggles.forEach(function (other) {
+      if (other !== el && other.getAttribute("data-excl") === excl && isOn(other)) {
+        other.setAttribute("aria-pressed", "false");
+        write(other.getAttribute("data-key"), "0");
+      }
+    });
+    el.setAttribute("aria-pressed", "true");
+    write(el.getAttribute("data-key"), "1");
+    paintPanels();
+  }
+
+  Array.prototype.slice.call(document.querySelectorAll("[data-preset]")).forEach(function (el) {
+    el.addEventListener("click", function () {
+      var target = document.querySelector('[data-key="' + el.getAttribute("data-preset") + '"]');
+      if (target) chooseOne(target);
+    });
+  });
+
+  function composeInquiry() {
+    var re = isOn(document.querySelector('[data-key="contact_realestate"]'));
+    var br = isOn(document.querySelector('[data-key="contact_brand"]'));
+    var type = re && br ? t("부동산 · 브랜드", "Real estate and brand")
+      : re ? t("부동산 · 정착 상담", "Real estate and settling")
+      : br ? t("브랜드 입점 · 판매 문의", "Brand entry and selling")
+      : t("(유형을 고르지 않았습니다)", "(no type chosen)");
+
+    var lines = [t("Konnec 문의", "Konnec inquiry"), t("유형: ", "Type: ") + type];
+
+    var checked = toggles.filter(function (el) {
+      return el.classList.contains("chk") && isOn(el);
+    }).map(function (el) {
+      var txt = el.querySelector(".chk-txt");
+      return "- " + (txt ? txt.textContent.replace(/\s+/g, " ").trim() : "");
+    });
+    if (checked.length) {
+      lines.push("");
+      lines.push(t("준비 상황:", "Where I am:"));
+      lines.push.apply(lines, checked);
+    }
+
+    var msg = note.value.trim();
+    if (msg) {
+      lines.push("");
+      lines.push(t("문의 내용:", "Message:"));
+      lines.push(msg);
+    }
+    return lines.join("\n");
+  }
+
+  var outBox = document.getElementById("inquiry-out");
+  var outText = document.getElementById("inquiry-text");
+
+  function copied() {
+    if (outBox) outBox.hidden = true;
+    toast(t("문의 내용을 복사했습니다. 이메일이나 메시지에 붙여넣어 보내주세요.",
+      "Your inquiry is copied — paste it into an email or message to send it."));
+  }
+
+  function fallbackCopy(text) {
+    if (!outBox || !outText) { toast(t("복사하지 못했습니다.", "Could not copy.")); return; }
+    outText.value = text;
+    outBox.hidden = false;
+    outText.focus();
+    outText.select();
+    toast(t("복사 기능을 쓸 수 없습니다. 아래 내용을 직접 복사해 주세요.",
+      "Copying is not available here — please copy the text below."));
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(copied, function () { fallbackCopy(text); });
+    } else {
+      fallbackCopy(text);
+    }
+  }
+
+  var sendBtn = document.getElementById("send-inquiry");
+  if (sendBtn) {
+    sendBtn.addEventListener("click", function () {
+      var re = isOn(document.querySelector('[data-key="contact_realestate"]'));
+      var br = isOn(document.querySelector('[data-key="contact_brand"]'));
+      if (!re && !br && !note.value.trim()) {
+        toast(t("문의 유형을 고르거나, 상황을 한 줄 남겨주세요.",
+          "Pick a type, or leave one line about your case."));
+        return;
+      }
+      var text = composeInquiry();
+      if (CONTACT_EMAIL) {
+        window.location.href = "mailto:" + CONTACT_EMAIL
+          + "?subject=" + encodeURIComponent(t("Konnec 문의", "Konnec inquiry"))
+          + "&body=" + encodeURIComponent(text);
+        return;
+      }
+      copyText(text);
+    });
+  }
+})();
+</script>
+</body>
+</html>
