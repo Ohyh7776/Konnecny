@@ -28,6 +28,16 @@
 <meta name="twitter:title" content="조카와 아들과 맨해튼 첫날 — 펜스테이션에서 센트럴파크까지">
 <meta name="twitter:description" content="시차에 적응하는 첫날은 짧게. 한 구역만 걷는 반나절 동선.">
 <meta name="twitter:image" content="https://konnecny.com/og-image.png">
+
+<!-- ══ TEMP · JOURNAL 비공개 (2026-12-14) ══════════════════════════════════
+     저널을 다시 열 때 이 주석 덩어리(HEAD 쪽: robots + refresh 두 줄)와
+     본문의 <div id="journal-hold">…</div> 한 덩어리만 지우면 원래대로 돌아갑니다.
+     검색 유입은 noindex 로 빼고, 들어온 사람은 meta refresh 로 홈(/)으로 보냅니다.
+     GitHub Pages 는 정적 호스팅이라 서버 301 이 없어 meta refresh 를 씁니다.
+     ════════════════════════════════════════════════════════════════════ -->
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="refresh" content="0; url=/">
+
 <link rel="stylesheet" href="../blog/blog.css">
 <script type="application/ld+json">
 {
@@ -54,6 +64,16 @@
 </script>
 </head>
 <body>
+
+<!-- TEMP · JOURNAL 비공개 (2026-12-14) — 저널 재오픈 시 이 <div> 한 덩어리만 삭제 -->
+<div id="journal-hold" style="position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:24px;background:var(--paper,#F7F8F6);color:var(--ink,#0F1F18);font-family:var(--font-body,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif);text-align:center">
+  <div style="max-width:30rem">
+    <p style="font-size:11px;letter-spacing:.18em;color:var(--muted,#54665D);margin:0 0 14px">KONNEC JOURNAL</p>
+    <p style="font-size:20px;font-weight:700;letter-spacing:-.01em;line-height:1.5;margin:0 0 10px">KONNEC JOURNAL는 준비 중입니다.<br>곧 다시 찾아뵙겠습니다.</p>
+    <p style="font-size:14px;color:var(--muted,#54665D);line-height:1.6;margin:0 0 20px">The KONNEC JOURNAL is coming soon. We&rsquo;ll be back shortly.</p>
+    <a href="/" style="display:inline-block;padding:11px 20px;background:var(--accent-bg,#0F3D2E);color:var(--accent-ink,#fff);border-radius:4px;font-size:14px;font-weight:700;text-decoration:none">홈으로 / Home</a>
+  </div>
+</div>
 
 <header class="site-head">
   <div class="wrap head-in">

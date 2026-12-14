@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
 
+# KONNEC JOURNAL — 준비 중 (2026-12-14). 저널 재오픈 시 아래 두 줄을 지우면 됩니다.
+# Journal is on hold until relaunch; remove the two Disallow lines when it reopens.
+Disallow: /blog
+Disallow: /blog.html
+
 Sitemap: https://konnecny.com/sitemap.xml
