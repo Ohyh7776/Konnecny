@@ -515,6 +515,29 @@
   .actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px;}
   .actions .btn{font-size:15px;padding:14px 22px;}
   .privacy{margin:14px 0 0 !important;font-size:12.5px;line-height:1.7;color:var(--muted);}
+  .btn:disabled{opacity:.55;cursor:default;}
+
+  /* ── inquiry sent state ───────────────────────────── */
+  .form-sent{display:none;}
+  .form.is-sent > .field-group,
+  .form.is-sent > .actions,
+  .form.is-sent > .privacy{display:none;}
+  .form.is-sent > .form-sent{display:block;}
+  .form-sent-box{
+    border:1px solid var(--line);border-left:3px solid var(--green);
+    background:#F8FAF8;border-radius:3px;padding:20px 20px 18px;
+  }
+  .form-sent-box h3{margin:0 0 8px;font-size:17px;font-weight:700;letter-spacing:-0.02em;color:var(--ink);}
+  .form-sent-box h3:focus{outline:none;}
+  .form-sent-box p{margin:0;font-size:13.5px;line-height:1.75;color:var(--muted);}
+  .form-sent .actions{margin-top:16px;}
+  .form-sent .actions .btn{font-size:14px;padding:12px 18px;}
+  .form-sent-again{margin:14px 0 0 !important;}
+  button.inline-link{
+    background:none;border:0;border-bottom:1px solid var(--line);padding:0 0 1px;
+    font-family:inherit;font-size:13px;color:var(--muted);cursor:pointer;
+  }
+  button.inline-link:hover{color:var(--green);border-bottom-color:var(--green);}
 
   /* ── direct contact ───────────────────────────────── */
   .direct{margin-top:clamp(34px,4vw,48px);border-top:2px solid var(--ink);}
@@ -1066,8 +1089,8 @@
         <a class="to-top" href="#top" data-en="Top ↑">맨 위로 ↑</a>
       </div>
 
-      <p class="lead read" data-en="Choose a type and leave a line about your situation, then send it as an email draft or copy it. Copy the message and send it on KakaoTalk if that is easier.">
-        문의 유형을 고르고 상황을 한 줄 남겨주세요. 이메일 초안으로 바로 보내시거나, 내용을 복사해 카카오톡으로 보내셔도 됩니다.
+      <p class="lead read" data-en="Choose a type and leave a line about your situation. It is submitted right here, and we'll get back to you. If you prefer email or KakaoTalk, you can reach me directly.">
+        문의 유형을 고르고 상황을 한 줄 남겨주세요. 이 페이지에서 바로 접수되며, 확인 후 연락드립니다. 이메일이나 카카오톡이 편하시면 직접 연락 주셔도 됩니다.
       </p>
 
       <div class="form-grid">
@@ -1145,12 +1168,24 @@
           </div>
 
           <div class="actions">
-            <button class="btn" type="submit" id="send"><span data-en="Write the email">이메일 작성하기</span><span class="arw">→</span></button>
+            <button class="btn" type="submit" id="send"><span data-en="Send inquiry">상담 문의 보내기</span><span class="arw">→</span></button>
             <button class="btn ghost" type="button" id="copy-inquiry" data-en="Copy the message">문의 내용 복사</button>
           </div>
-          <p class="privacy" data-en="What you type is used only for the email draft or the copy. It is not stored or sent automatically on this page. Please do not enter payment details or sensitive information.">
-            입력한 연락처는 이메일 초안 또는 문의 내용 복사에만 사용됩니다. 이 페이지에서 저장하거나 자동 전송하지 않습니다. 금융 서류나 민감한 정보는 입력하지 마세요.
+          <p class="privacy" data-en="What you send is saved to Konnec's Google Form and used only to reply to you. Nothing is stored on this page itself. Please do not enter financial documents or sensitive information.">
+            보내주신 내용은 Konnec의 Google Form에 접수되어 답변을 위한 연락에만 사용됩니다. 이 페이지 자체에는 저장되지 않습니다. 금융 서류나 민감한 정보는 입력하지 마세요.
           </p>
+
+          <div class="form-sent" id="inquiry-sent">
+            <div class="form-sent-box" role="status" aria-live="polite">
+              <h3 id="sent-cap" tabindex="-1" data-en="Your inquiry has been received.">문의가 접수되었습니다.</h3>
+              <p data-en="We'll review it and get back to you shortly. If you'd like to keep a copy, send it as an email or copy the message.">확인 후 빠르게 연락드릴게요. 내용을 남겨두고 싶으시면 이메일로 보내시거나 복사해 두세요.</p>
+              <div class="actions">
+                <button class="btn ghost" type="button" id="sent-email" data-en="Send it as an email">이메일로 보내기</button>
+                <button class="btn ghost" type="button" id="sent-copy" data-en="Copy the message">문의 내용 복사</button>
+              </div>
+              <p class="form-sent-again"><button class="inline-link" type="button" id="sent-new" data-en="Write another inquiry">새 문의 작성</button></p>
+            </div>
+          </div>
         </form>
 
         <div class="direct">
@@ -1312,6 +1347,17 @@
   var CONTACT_EMAIL = "hello@konnecny.com";
   var KAKAO_ID = "Zoe7776";
 
+  /* 상담 문의 접수 — Konnec Google Form (konnecny.com) */
+  var FORM_ACTION = "https://docs.google.com/forms/d/e/1FAIpQLSdZs8x_MGTPucl5KGnT_bLGHaWmCz3Shafvk0bI8IizT6l9Tw/formResponse";
+  var FORM_FIELDS = [
+    ["type", "entry.84371468"],   /* 문의 유형 */
+    ["name", "entry.1984030112"], /* 이름 */
+    ["email", "entry.919860846"], /* 이메일 */
+    ["phone", "entry.1850794702"], /* 전화번호 */
+    ["shop", "entry.299402778"],  /* 회사·매장 */
+    ["note", "entry.1369484636"]  /* 문의 내용 */
+  ];
+
   function $(sel, root) { return (root || document).querySelector(sel); }
   function $$(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
   function t(ko, en) { return document.documentElement.lang === "en" ? en : ko; }
@@ -1427,13 +1473,70 @@
     return true;
   }
 
-  $("#inquiry-form").addEventListener("submit", function (e) {
-    e.preventDefault();
-    if (!valid()) return;
+  var formEl = $("#inquiry-form");
+
+  function mailtoInquiry() {
     var subject = "Konnec — " + (chosenAttr("subj") || t("문의", "Inquiry"));
     window.location.href = "mailto:" + CONTACT_EMAIL
       + "?subject=" + encodeURIComponent(subject)
       + "&body=" + encodeURIComponent(compose());
+  }
+
+  function inquiryFields() {
+    var picked = $('.choice[aria-pressed="true"]');
+    return {
+      type: picked ? (picked.getAttribute("data-label-ko") || "") : "",
+      name: fName.value.trim(),
+      email: fEmail.value.trim(),
+      phone: fPhone.value.trim(),
+      shop: fShop.value.trim(),
+      note: fNote.value.trim()
+    };
+  }
+
+  function inquiryBody() {
+    var v = inquiryFields(), body = new URLSearchParams();
+    FORM_FIELDS.forEach(function (pair) {
+      var val = v[pair[0]];
+      if (val) body.append(pair[1], val);
+    });
+    return body;
+  }
+
+  function showSent() {
+    var send = $("#send");
+    if (send) { send.disabled = false; send.removeAttribute("aria-busy"); }
+    formEl.classList.add("is-sent");
+    var cap = $("#sent-cap");
+    if (cap) { try { cap.focus(); } catch (e) {} }
+  }
+
+  formEl.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (!valid()) return;
+    if (!window.fetch) { mailtoInquiry(); return; }
+    var send = $("#send");
+    if (send) { send.disabled = true; send.setAttribute("aria-busy", "true"); }
+    fetch(FORM_ACTION, {
+      method: "POST",
+      mode: "no-cors",
+      body: inquiryBody()
+    }).then(showSent, function () {
+      if (send) { send.disabled = false; send.removeAttribute("aria-busy"); }
+      toast(t("접수하지 못했습니다. 이메일로 보내거나 내용을 복사해 주세요.",
+              "Could not submit — please send it as an email or copy the message."));
+    });
+  });
+
+  $("#sent-email").addEventListener("click", mailtoInquiry);
+  $("#sent-copy").addEventListener("click", function () {
+    copyText(compose(), t("문의 내용을 복사했습니다. 이메일로 붙여넣어 보내주세요.", "Copied — paste it into an email to send."));
+  });
+  $("#sent-new").addEventListener("click", function () {
+    formEl.classList.remove("is-sent");
+    formEl.reset();
+    choices.forEach(function (o) { o.setAttribute("aria-pressed", "false"); });
+    fName.focus();
   });
 
   function fallbackCopy(text, okMsg) {
