@@ -427,6 +427,19 @@
   .jcard.feature:hover .j-go span{border-bottom-color:#fff;}
   .sec .jall{margin:18px 0 0;font-size:13.5px;color:var(--muted);}
   .jall span.sep{color:#C3C9C2;margin:0 7px;}
+  /* journal cards: unlinked until the first post is published */
+  .jcard.is-soon{cursor:default;}
+  .jcard.is-soon:hover{border-color:var(--line);transform:none;background:var(--paper);}
+  .jcard.feature.is-soon:hover{background:var(--green);border-color:var(--green);}
+  .jcard.is-soon .j-go{color:var(--muted-2);font-weight:600;}
+  .jcard.is-soon .j-go span,
+  .jcard.is-soon:hover .j-go span,
+  .jcard.feature.is-soon:hover .j-go span{border-bottom:0;padding-bottom:0;}
+  .jcard.feature.is-soon .j-go{color:rgba(255,255,255,.68);}
+  .sec .jall .jall-soon{color:var(--muted-2);font-weight:600;}
+  @media (max-width:599px){
+    .sec .jall .jall-soon{display:block;width:-webkit-max-content;width:max-content;}
+  }
 
   /* ── reference / compliance block ─────────────────── */
   .refblock{
@@ -1046,34 +1059,34 @@
       </p>
 
       <div class="jgrid">
-        <a class="jcard feature" href="blog.html">
-          <span class="j-kick"><span>01</span><span class="j-arrow" aria-hidden="true">↗</span></span>
+        <div class="jcard feature is-soon">
+          <span class="j-kick"><span>01</span></span>
           <h4>Retail &amp; Trends</h4>
           <p data-en="Store and brand trends in New York">뉴욕 매장 및 브랜드 트렌드</p>
-          <span class="j-go"><span data-en="Read the notes">글 모아 보기</span></span>
-        </a>
-        <a class="jcard" href="blog/2026-12-22-manhattan-first-day.html">
-          <span class="j-kick"><span>02</span><span class="j-arrow" aria-hidden="true">↗</span></span>
+          <span class="j-go"><span data-en="Coming soon">준비 중</span></span>
+        </div>
+        <div class="jcard is-soon">
+          <span class="j-kick"><span>02</span></span>
           <h4>New York Life</h4>
           <p data-en="Food, culture, travel, everyday">맛집, 문화, 여행, 일상</p>
-          <span class="j-go"><span data-en="Read the notes">글 모아 보기</span></span>
-        </a>
-        <a class="jcard" href="blog.html">
-          <span class="j-kick"><span>03</span><span class="j-arrow" aria-hidden="true">↗</span></span>
+          <span class="j-go"><span data-en="Coming soon">준비 중</span></span>
+        </div>
+        <div class="jcard is-soon">
+          <span class="j-kick"><span>03</span></span>
           <h4>Real Estate</h4>
           <p data-en="New York real estate and neighbourhoods">뉴욕 부동산 및 지역 정보</p>
-          <span class="j-go"><span data-en="Read the notes">글 모아 보기</span></span>
-        </a>
-        <a class="jcard" href="blog.html">
-          <span class="j-kick"><span>04</span><span class="j-arrow" aria-hidden="true">↗</span></span>
+          <span class="j-go"><span data-en="Coming soon">준비 중</span></span>
+        </div>
+        <div class="jcard is-soon">
+          <span class="j-kick"><span>04</span></span>
           <h4>Business Insights</h4>
           <p data-en="Korean brands entering the US market">한국 브랜드의 미국 진출 정보</p>
-          <span class="j-go"><span data-en="Read the notes">글 모아 보기</span></span>
-        </a>
+          <span class="j-go"><span data-en="Coming soon">준비 중</span></span>
+        </div>
       </div>
 
       <p class="jall">
-        <a class="inline-link" href="blog.html" data-en="Konnec Journal · all posts ↗">KONNEC JOURNAL 전체 글 ↗</a>
+        <span class="jall-soon" data-en="KONNEC JOURNAL · coming soon">KONNEC JOURNAL · 준비 중</span>
         <span class="sep">·</span>
         <a class="inline-link" href="https://instagram.com/konnec.ny" target="_blank" rel="noopener" data-en="Instagram @konnec.ny ↗">Instagram @konnec.ny ↗</a>
       </p>
