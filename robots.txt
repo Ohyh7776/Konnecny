@@ -1,9 +1,21 @@
 User-agent: *
 Allow: /
-
-# KONNEC JOURNAL — 준비 중 (2026-12-14). 저널 재오픈 시 아래 두 줄을 지우면 됩니다.
-# Journal is on hold until relaunch; remove the two Disallow lines when it reopens.
 Disallow: /blog
 Disallow: /blog.html
+
+# 네이버 검색 로봇 (Yeti) · 다음/카카오 로봇 (Daumoa)
+# Specific user-agent groups do not inherit the * rules, so the /blog lines repeat here.
+User-agent: Yeti
+Allow: /
+Disallow: /blog
+Disallow: /blog.html
+
+User-agent: Daumoa
+Allow: /
+Disallow: /blog
+Disallow: /blog.html
+
+# KONNEC JOURNAL — 준비 중 (2026-12-14). 저널 재오픈 시 /blog 두 줄만 지우면 됩니다.
+# Journal is on hold until relaunch; remove the /blog + /blog.html lines (in every group) when it reopens.
 
 Sitemap: https://konnecny.com/sitemap.xml
