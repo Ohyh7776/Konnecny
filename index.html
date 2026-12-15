@@ -546,7 +546,7 @@
   .jcard.feature:hover .j-go span{border-bottom-color:#fff;}
   .sec .jall{margin:18px 0 0;font-size:13.5px;color:var(--muted);}
   .jall span.sep{color:#C3C9C2;margin:0 7px;}
-  /* journal cards: unlinked until the first post is published */
+  /* journal cards: unlinked until a post is published; 03 is live since 2026-12-15 */
   .jcard.is-soon{cursor:default;}
   .jcard.is-soon:hover{border-color:var(--line);transform:none;background:var(--paper);}
   .jcard.feature.is-soon:hover{background:var(--green);border-color:var(--green);}
@@ -1191,12 +1191,12 @@
           <p data-en="Food, culture, travel, everyday">맛집, 문화, 여행, 일상</p>
           <span class="j-go"><span data-en="Coming soon">준비 중</span></span>
         </div>
-        <div class="jcard is-soon">
+        <a class="jcard" href="journal/coop-board-school-tips.html">
           <span class="j-kick"><span>03</span></span>
           <h4>Real Estate</h4>
           <p data-en="New York real estate and neighbourhoods">뉴욕 부동산 및 지역 정보</p>
-          <span class="j-go"><span data-en="Coming soon">준비 중</span></span>
-        </div>
+          <span class="j-go"><span data-en="Read article →">첫 글 읽기 →</span></span>
+        </a>
         <div class="jcard is-soon">
           <span class="j-kick"><span>04</span></span>
           <h4>Business Insights</h4>
@@ -1206,7 +1206,7 @@
       </div>
 
       <p class="jall">
-        <span class="jall-soon" data-en="KONNEC JOURNAL · coming soon">KONNEC JOURNAL · 준비 중</span>
+        <a class="inline-link" href="journal/coop-board-school-tips.html" data-en="KONNEC JOURNAL · 03 Real Estate open →">KONNEC JOURNAL · 03 Real Estate 오픈 →</a>
         <span class="sep">·</span>
         <a class="inline-link" href="https://instagram.com/konnec.ny" target="_blank" rel="noopener" data-en="Instagram @konnec.ny ↗">Instagram @konnec.ny ↗</a>
       </p>
