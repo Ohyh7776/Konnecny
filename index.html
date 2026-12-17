@@ -191,13 +191,13 @@
   section{scroll-margin-top:96px;}
 
   /* ── header ───────────────────────────────────────── */
-  .masthead{padding-top:18px;}
+  .masthead{padding-top:9px;}
   .masthead-in{
     display:flex;align-items:center;justify-content:space-between;gap:16px;
-    padding-bottom:16px;
+    padding-bottom:9px;
   }
   .logo{display:block;flex:none;text-decoration:none;}
-  .logo img{display:block;height:34px;width:auto;mix-blend-mode:multiply;}
+  .logo img{display:block;height:51px;width:auto;mix-blend-mode:multiply;}
   .lang{
     display:inline-flex;align-items:center;padding:3px;gap:2px;flex:none;
     border:1px solid var(--line);border-radius:999px;background:var(--paper);
@@ -230,9 +230,9 @@
   /* ── hero ─────────────────────────────────────────── */
   .hero{padding-bottom:clamp(30px,3.4vw,44px);}
   .legal-strip{
-    padding:14px 0 16px;border-bottom:1px solid var(--line-2);margin-bottom:clamp(20px,2.6vw,30px);
+    padding:11px 0 12px;border-bottom:1px solid var(--line-2);margin-bottom:clamp(16px,2.2vw,26px);
   }
-  .legal-strip p{display:flex;flex-direction:column;margin:0;font-size:14px;line-height:1.7;color:var(--ink-2);letter-spacing:-0.006em;}
+  .legal-strip p{display:flex;flex-direction:column;margin:0;font-size:12.5px;line-height:1.55;color:var(--ink-2);letter-spacing:-0.006em;}
   .legal-strip p > span{display:block;}
   .legal-strip p + p{margin-top:4px;font-size:13.5px;}
   .legal-strip a{
@@ -242,15 +242,16 @@
   .legal-strip-links a + a{margin-left:12px;}
   .legal-strip-links a + a::before{content:"·";margin-right:12px;color:#B9C0BA;}
 
+  .hero-grid{display:grid;gap:0;}
   .hero-photo{margin:0;position:relative;}
   .hero-photo img{
-    display:block;width:100%;height:auto;aspect-ratio:2.47/1;
-    object-fit:cover;object-position:50% 52%;border-radius:2px;
+    display:block;width:100%;height:auto;aspect-ratio:2.8/1;
+    object-fit:cover;object-position:50% 58%;border-radius:2px;
     background:var(--tint);
     box-shadow:0 1px 0 rgba(20,32,26,.04);
   }
 
-  .hero-body{padding-top:clamp(26px,3.2vw,40px);}
+  .hero-body{padding-top:clamp(22px,2.6vw,30px);}
   .eyebrow{
     display:flex;align-items:center;gap:13px;margin:0 0 20px;
     font-size:11.5px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;color:var(--green-3);
@@ -786,13 +787,22 @@
     .legal-strip p > span{display:inline;}
     .legal-strip p > span + span::before{content:" · ";}
     :root{--pad:28px;}
-    .masthead{padding-top:24px;}
-    .logo img{height:38px;}
+    .masthead{padding-top:12px;}
+    .logo img{height:57px;}
     .nav-in{height:56px;gap:32px;}
     .nav-in a{font-size:15px;}
     .hero{padding-bottom:56px;}
-    .legal-strip{padding:16px 0 18px;}
-    .legal-strip p{font-size:15px;}
+    .hero-grid{
+      grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);
+      gap:clamp(30px,3.4vw,48px);align-items:stretch;
+    }
+    .hero-body{grid-column:1;grid-row:1;padding-top:0;display:flex;flex-direction:column;justify-content:center;}
+    .hero-grid h1{font-size:clamp(36px,4.4vw,54px);max-width:100%;}
+    .hero-grid h1:lang(en){font-size:clamp(32px,3.7vw,46px);letter-spacing:-0.04em;}
+    .hero-photo{grid-column:2;grid-row:1;height:100%;}
+    .hero-photo img{aspect-ratio:auto;height:100%;min-height:320px;max-height:440px;object-position:50% 55%;}
+    .legal-strip{padding:14px 0 14px;}
+    .legal-strip p{font-size:14.5px;line-height:1.6;}
     .teasers{grid-template-columns:1fr 1fr 1fr;gap:14px;}
     .teaser.tintblock{grid-column:auto;}
     .duo{grid-template-columns:1fr 1fr;gap:14px;}
@@ -808,7 +818,7 @@
     .direct{margin-top:0;}
   }
   @media (max-width:599px){
-    .hero-photo img{aspect-ratio:2/1;}
+    .hero-photo img{aspect-ratio:2.8/1;}
     .legal-strip-links a{display:block;width:-webkit-max-content;width:max-content;max-width:100%;border-bottom:0;text-decoration:underline;text-decoration-color:#C2C9C3;text-underline-offset:3px;}
     .legal-strip-links a + a{margin-left:0;margin-top:1px;}
     .legal-strip-links a + a::before{content:none;}
@@ -862,11 +872,10 @@
 
 <nav class="navbar" aria-label="Sections">
   <div class="col nav-in">
-    <a href="#about" data-en="About">대표 소개</a>
+    <a href="#about" data-en="About">소개</a>
     <a href="#realestate" data-en="Real estate">부동산</a>
     <a href="#owners" data-en="Local support">현지 지원</a>
-    <a href="#us-entry" data-en="US market">미국 진출</a>
-    <a href="#design" data-en="Design">디자인</a>
+    <a href="#us-entry" data-en="Discover">미국 진출</a>
     <a href="#journal" data-en="Journal">저널</a>
     <a href="#contact" data-en="Contact">상담 문의</a>
   </div>
@@ -878,9 +887,9 @@
     <!-- ── hero ─────────────────────────────────────── -->
     <section class="hero" id="home">
       <div class="legal-strip">
-        <p data-en="Yunhee (Zoe) Oh · NY Licensed Real Estate Salesperson · Promise Realty LLC · 347-881-6766">
-          <span>Yunhee (Zoe) Oh · NY Licensed Real Estate Salesperson</span>
-          <span>Promise Realty LLC · 347-881-6766</span>
+        <p data-en="Yunhee (Zoe) Oh · NYS Licensed Real Estate Salesperson #10401324902 · Promise Realty LLC · 188-02 Northern Blvd. 2nd Fl., Flushing, NY 11358 · Tel 718-631-4989">
+          <span>Yunhee (Zoe) Oh · NYS Licensed Real Estate Salesperson #10401324902</span>
+          <span>Promise Realty LLC · 188-02 Northern Blvd. 2nd Fl., Flushing, NY 11358 · Tel 718-631-4989</span>
         </p>
         <p class="legal-strip-links">
           <a href="https://dos.ny.gov/fair-housing-notice" target="_blank" rel="noopener" data-en="NYS Fair Housing Notice ↗">NYS Fair Housing Notice ↗</a>
@@ -889,6 +898,7 @@
       </div>
 
       <!-- 조이 님 뉴욕 사진으로 교체: assets/hero-nyc.jpg -->
+      <div class="hero-grid">
       <figure class="hero-photo">
         <img src="assets/hero-nyc.jpg" alt="이스트리버 건너 맨해튼 스카이라인 (Manhattan skyline across the East River)" width="1600" height="640">
       </figure>
@@ -906,6 +916,7 @@
         <p class="hero-meta">
           <span data-en="US market entry · New York real estate · local asset support">미국 시장 진출 · 뉴욕 부동산 · 현지 자산</span><span class="sep">·</span><span data-en="Korean / English">한국어 / 영어</span>
         </p>
+      </div>
       </div>
 
       <div class="teasers">
@@ -954,7 +965,8 @@
           </p>
           <ul class="bio-list">
             <li data-en="New York Licensed Real Estate Salesperson">New York Licensed Real Estate Salesperson</li>
-            <li data-en="School of Visual Arts — Graphic Design · Fashion">School of Visual Arts — Graphic Design · Fashion</li>
+            <li data-en="School of Visual Arts (SVA) — Graphic Design">School of Visual Arts(SVA) — 그래픽 디자인 전공</li>
+            <li data-en="Fashion Design — studied in Korea">패션 디자인 — 한국 전공</li>
             <li data-en="10+ years of design practice">10년 이상의 디자인 실무 경험</li>
             <li data-en="Fashion &amp; beauty industry, and company operations">패션·뷰티 업계 및 기업 운영 경험</li>
             <li data-en="Korean–English business communication">한국어·영어 비즈니스 커뮤니케이션</li>
@@ -1127,8 +1139,8 @@
       <div class="paid" id="design">
         <span class="label"><b>+</b><span data-en="Paid design project">유료 디자인 프로젝트</span></span>
         <h3 data-en="Design &amp; brand localisation">디자인 &amp; 브랜드 현지화 프로젝트</h3>
-        <p class="read" data-en="SVA graphic design and fashion, and more than ten years of design practice, applied to what a US buyer, broker or store actually reads.">
-          SVA 그래픽 디자인·패션 전공과 10년 이상의 디자인 실무로, 미국 바이어와 매장에서 실제로 읽히는 비주얼을 만듭니다.
+        <p class="read" data-en="Graphic design at SVA, fashion design studied in Korea, and more than ten years of design practice, applied to what a US buyer, broker or store actually reads.">
+          SVA 그래픽 디자인 전공, 한국에서의 패션 디자인 전공, 10년 이상의 디자인 실무로 미국 바이어와 매장에서 실제로 읽히는 비주얼을 만듭니다.
         </p>
 
         <div class="steps">
@@ -1263,7 +1275,7 @@
                 <span class="letter">B</span>
                 <span class="c-body">
                   <strong data-en="Local support for owners abroad">해외 소유주 현장 지원</strong>
-                  <small data-en="Site visits · quote comparison · work checks · regular visits">현장 방문 · 견적 비교 · 작업 확인 · 정기 접검</small>
+                  <small data-en="Site visits · quote comparison · work checks · regular visits">현장 방문 · 견적 비교 · 작업 확인 · 정기 점검</small>
                 </span>
                 <span class="box" aria-hidden="true"></span>
               </button>
@@ -1420,6 +1432,7 @@
         <h3 data-en="Brokerage and licence">소속 브로커 및 면허</h3>
         <p data-en="<b>Yunhee (Zoe) Oh</b> — NY Licensed Real Estate Salesperson · Lic. #10401324902"><b>Yunhee (Zoe) Oh</b> — 뉴욕주 공인 부동산 세일즈퍼슨 · Lic. #10401324902</p>
         <p data-en="Promise Realty LLC · 188-02 Northern Blvd. 2nd Fl., Flushing, NY 11358 · Tel 718-631-4989">Promise Realty LLC · 188-02 Northern Blvd. 2nd Fl., Flushing, NY 11358 · Tel 718-631-4989</p>
+        <p data-en="Real estate advertising disclosure (19 NYCRR §175.25): the licensee's name and title are shown separately from the brokerage's name, business address and telephone number above. Advertising by this licensee is made on behalf of Promise Realty LLC.">부동산 광고 고지(19 NYCRR §175.25): 위와 같이 면허상 이름·직함과 소속 브로커의 상호·사업장 주소·전화번호를 구분해 표시합니다. 이 광고는 Promise Realty LLC를 대리하여 게재합니다.</p>
         <p data-en="Real estate brokerage, leasing and rent collection are handled through Promise Realty LLC. Konnec's design and market research services are independent and separate from that brokerage work.">부동산 중개·임대·임대료 수납 등 면허가 필요한 업무는 Promise Realty LLC를 통해 진행됩니다. 디자인·시장 조사 등 Konnec의 독립 서비스는 이 중개 업무와 분리되어 있습니다.</p>
         <ul>
           <li><a href="https://www.promisere.com/" target="_blank" rel="noopener"><span data-en="Promise Realty LLC ↗">Promise Realty LLC ↗</span><small data-en="Brokerage website">소속 브로커 홈페이지</small></a></li>
