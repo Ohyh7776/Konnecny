@@ -1376,8 +1376,8 @@
               <dt data-en="KakaoTalk">카카오톡</dt>
               <dd>
                 <span class="kakao-inline">
-                  <b>코넥 Konnec NY</b>
-                  <button class="copy" type="button" id="copy-kakao" data-en="Copy link">링크 복사</button>
+                  <b>Zoe7776</b>
+                  <button class="copy" type="button" id="copy-kakao" data-en="Copy ID">ID 복사</button>
                 </span>
               </dd>
             </div>
@@ -1389,11 +1389,11 @@
 
           <div class="qr-block">
             <button class="qr-btn" type="button" id="qr-open" aria-label="카카오톡 QR 크게 보기">
-              <img src="assets/kakao-qr.png" alt="코넥 Konnec NY 카카오톡 채널 QR 코드" width="84" height="84">
+              <img src="assets/kakao-qr.png" alt="카카오톡 Zoe7776 QR 코드" width="84" height="84">
             </button>
             <div class="qr-txt">
-              <b data-en="KakaoTalk Channel">카카오톡 채널</b>
-              <span data-en="Scan to open the Konnec NY channel.">스캔하면 코넥 Konnec NY 채널로 연결됩니다.</span>
+              <b data-en="KakaoTalk QR">카카오톡 QR</b>
+              <span data-en="Scan to add Zoe7776.">스캔하면 Zoe7776을 추가할 수 있습니다.</span>
             </div>
           </div>
 
@@ -1456,9 +1456,9 @@
         <img src="konnec-logo.png" alt="Konnec">
       </div>
       <div class="foot-lines">
-        <div data-en="<b>Yunhee (Zoe) Oh</b> is a New York Licensed Real Estate Salesperson (Lic. #10401324902) affiliated with Promise Realty LLC. Call or text 347-881-6766 · hello@konnecny.com · KakaoTalk channel Konnec NY.">
+        <div data-en="<b>Yunhee (Zoe) Oh</b> is a New York Licensed Real Estate Salesperson (Lic. #10401324902) affiliated with Promise Realty LLC. Call or text 347-881-6766 · hello@konnecny.com · KakaoTalk Zoe7776.">
           <b>Yunhee (Zoe) Oh</b>는 Promise Realty LLC 소속 뉴욕주 공인 부동산 세일즈퍼슨(Lic. #10401324902)입니다.
-          전화·문자 347-881-6766 · hello@konnecny.com · 카카오톡 채널 Konnec NY.
+          전화·문자 347-881-6766 · hello@konnecny.com · 카카오톡 Zoe7776.
         </div>
         <div>Promise Realty LLC · 188-02 Northern Blvd. 2nd Fl., Flushing, NY 11358 · Tel 718-631-4989</div>
         <div data-en="Inquiries outside New York are referral only; licensed work there is handled by a professional licensed in that state. <a href=&quot;https://dos.ny.gov/fair-housing-notice&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;>NYS Fair Housing Notice</a>">
@@ -1498,11 +1498,11 @@
 <!-- ── QR lightbox ──────────────────────────────────── -->
 <div class="lb" id="qr-lb" role="dialog" aria-modal="true" aria-label="카카오톡 QR 코드" hidden>
   <div class="lb-bar">
-    <p class="lb-cap"><span>KakaoTalk Channel · Konnec NY</span><span data-en="Scan to open">스캔해서 열기</span></p>
+    <p class="lb-cap"><span>KakaoTalk · Zoe7776</span><span data-en="Scan to add">스캔해서 추가</span></p>
     <button class="lb-x" type="button" id="qr-x" aria-label="닫기">✕</button>
   </div>
   <div class="lb-body">
-    <img src="assets/kakao-qr.png" alt="코넥 Konnec NY 카카오톡 채널 QR 코드">
+    <img src="assets/kakao-qr.png" alt="카카오톡 Zoe7776 QR 코드">
   </div>
 </div>
 
@@ -1511,7 +1511,7 @@
   "use strict";
 
   var CONTACT_EMAIL = "hello@konnecny.com";
-  var KAKAO_URL = "https://pf.kakao.com/_bqXDX";
+  var KAKAO_ID = "Zoe7776";
 
   /* 상담 문의 접수 — Konnec Google Form (konnecny.com) */
   var FORM_ACTION = "https://docs.google.com/forms/d/e/1FAIpQLSdZs8x_MGTPucl5KGnT_bLGHaWmCz3Shafvk0bI8IizT6l9Tw/formResponse";
@@ -1728,13 +1728,13 @@
   });
 
   $("#copy-kakao").addEventListener("click", function () {
-    copyText(KAKAO_URL, t("카카오톡 채널 주소를 복사했습니다.", "KakaoTalk channel link copied."));
+    copyText(KAKAO_ID, t("카카오톡 ID(Zoe7776)를 복사했습니다.", "KakaoTalk ID (Zoe7776) copied."));
   });
 
   var dockKakao = $("#dock-kakao");
   if (dockKakao) dockKakao.addEventListener("click", function () {
-    copyText(KAKAO_URL, t("카카오톡 채널 주소를 복사했습니다. 카톡에 붙여 넣어 주세요.",
-      "KakaoTalk channel link copied — paste it into KakaoTalk."));
+    copyText(KAKAO_ID, t("카카오톡 ID(Zoe7776)를 복사했습니다. 친구 추가에 붙여넣어 주세요.",
+      "KakaoTalk ID (Zoe7776) copied — paste it into KakaoTalk."));
   });
 
   /* ── ads: 전체 포트폴리오 보기 ────────────────────── */
