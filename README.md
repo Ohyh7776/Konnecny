@@ -9,7 +9,7 @@ Static site, served by GitHub Pages from the repository root (`main` branch).
 | --- | --- |
 | `index.html` | The single page — eight blocks (Home · About · Press/광고 내역 · Real Estate · Remote Setup · Discover · Journal · Contact), KO/EN toggle |
 | `assets/ads/` | Newspaper-ad strips for the Press section (2019–2020 Korea Times ads; each strip is Zoe's own panel plus the listing ads beside it in that row). Source scans and crops are kept outside the repo; each file is a 1500px-wide JPEG |
-| `blog.html` | Blog list — four categories (맛집 · 10대와 갈 곳 · 쇼핑 · 새로 생긴 곳), filter buttons, card grid |
+| `blog.html` | Blog list — four categories (맛집 · 동네 산책 · 쇼핑 · 새로 생긴 곳), filter buttons, card grid |
 | `blog/` | Blog posts. `2026-12-22-manhattan-first-day.html` is the post template; `README.md` explains how to add photos and posts |
 | `blog/blog.css` | Stylesheet shared by the blog pages (same tokens as `index.html`) |
 | `images/` | Blog photos, plus `placeholder.svg` shown until a photo is added |
