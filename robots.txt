@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Allow: /blog/2026-12-23-jfk-terminal-1-korean-air-pickup.html
 Disallow: /blog
 Disallow: /blog.html
 
@@ -7,11 +8,13 @@ Disallow: /blog.html
 # Specific user-agent groups do not inherit the * rules, so the /blog lines repeat here.
 User-agent: Yeti
 Allow: /
+Allow: /blog/2026-12-23-jfk-terminal-1-korean-air-pickup.html
 Disallow: /blog
 Disallow: /blog.html
 
 User-agent: Daumoa
 Allow: /
+Allow: /blog/2026-12-23-jfk-terminal-1-korean-air-pickup.html
 Disallow: /blog
 Disallow: /blog.html
 
