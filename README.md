@@ -9,9 +9,9 @@ Static site, served by GitHub Pages from the repository root (`main` branch).
 | --- | --- |
 | `index.html` | The single page — eight blocks (Home · About · Press/광고 내역 · Real Estate · Remote Setup · Discover · Journal · Contact), KO/EN toggle |
 | `assets/ads/` | Newspaper-ad strips for the Press section (2019–2020 Korea Times ads; each strip is Zoe's own panel plus the listing ads beside it in that row). Source scans and crops are kept outside the repo; each file is a 1500px-wide JPEG |
-| `blog.html` | Blog list — four categories (맛집 · 동네 산책 · 쇼핑 · 새로 생긴 곳), filter buttons, card grid |
-| `blog/` | Blog posts. `2026-12-22-manhattan-first-day.html` is the post template; `README.md` explains how to add photos and posts |
-| `blog/blog.css` | Stylesheet shared by the blog pages (same tokens as `index.html`) |
+| `blog.html` | Blog list — four categories (맛집 · 동네 산책 · 쇼핑·리테일 · 실전 팁), filter buttons, card grid (A-design, `assets/site.css` + `assets/blog.css`) |
+| `blog/` | Blog posts on the unified A-design. `2026-12-26-soho-kbeauty-retail-report.html` is the post template; `blog/README.md` explains how to add photos and posts |
+| `assets/blog.css` | Stylesheet shared by the blog list and post pages (same tokens as `assets/site.css`) |
 | `images/` | Blog photos, plus `placeholder.svg` shown until a photo is added |
 | `sitemap.xml`, `robots.txt` | Search engine basics |
 | `konnec-logo.png` | Wordmark |
