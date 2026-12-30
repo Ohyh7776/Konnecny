@@ -213,6 +213,7 @@ body.menu-open{overflow:hidden;}
 .hero-intro{margin:0;max-width:520px;}
 .hero-intro p{margin:0;font-size:17.5px;line-height:1.8;color:#403E39;letter-spacing:-.008em;font-weight:400;}
 .hero-intro p + p{margin-top:12px;font-weight:700;color:var(--ink);font-size:18px;line-height:1.72;}
+.hero-intro p.hero-note{margin-top:14px;font-weight:400;font-size:13px;line-height:1.68;color:var(--muted);letter-spacing:0;}
 .hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:32px;}
 .hero-cta .btn{padding:15px 20px;font-size:14px;}
 .hero-cta .btn.accent{padding:15px 24px;}
