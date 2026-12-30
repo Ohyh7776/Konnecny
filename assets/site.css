@@ -247,6 +247,17 @@ body.menu-open{overflow:hidden;}
   content:"";width:8px;height:8px;border-right:1.5px solid var(--gold-2);border-top:1.5px solid var(--gold-2);
   transform:rotate(45deg);display:none;margin-left:auto;flex:none;
 }
+/* 01 primary focus — Manhattan buildings & commercial real estate */
+.strip-item.is-primary{
+  background:var(--ivory);border:1px solid var(--gold);
+  box-shadow:0 12px 28px rgba(15,43,33,.07);margin:-1px 0;
+}
+.strip-item.is-primary::before{content:"";position:absolute;left:-1px;right:-1px;top:-1px;height:5px;background:var(--green);}
+.strip-item.is-primary:hover{background:#F5F0E5;}
+.strip-badge{
+  position:absolute;top:15px;right:16px;font-family:var(--sans);font-size:10.5px;font-weight:600;
+  letter-spacing:.14em;color:var(--gold-2);text-transform:uppercase;line-height:1;
+}
 
 /* ── target retailers ─────────────────────────────────────── */
 .retail{padding:clamp(48px,5.4vw,74px) 0 clamp(42px,4.6vw,60px);border-bottom:1px solid var(--line);background:var(--ivory);}
@@ -294,6 +305,14 @@ body.menu-open{overflow:hidden;}
 .svc-num{font-family:var(--serif);font-size:15px;font-weight:600;letter-spacing:.18em;color:var(--gold-2);}
 .svc-card h3{margin:0;font-family:var(--serif);font-weight:600;font-size:clamp(22px,2vw,28px);line-height:1.22;color:var(--ink);letter-spacing:-.005em;}
 .svc-card .svc-ko{margin:5px 0 0;font-size:12.5px;font-weight:500;letter-spacing:.02em;color:var(--gold-2);}
+.svc-meta{display:inline-flex;align-items:center;gap:10px;}
+.svc-badge{
+  display:inline-flex;align-items:center;font-family:var(--sans);font-size:10.5px;font-weight:600;
+  letter-spacing:.12em;color:var(--gold-2);text-transform:uppercase;line-height:1;white-space:nowrap;
+  border:1px solid rgba(176,147,90,.5);background:rgba(176,147,90,.08);padding:4px 8px;
+}
+.svc-card.is-primary{border-color:var(--gold);background:var(--ivory);box-shadow:0 16px 38px rgba(15,43,33,.08);}
+.svc-card.is-primary::before{height:4px;background:var(--green);}
 .svc-list{list-style:none;margin:20px 0 0;padding:16px 0 0;border-top:1px solid var(--line-soft);display:grid;gap:9px;}
 .svc-list li{position:relative;padding-left:17px;font-size:14px;line-height:1.62;color:#403E39;letter-spacing:-.004em;}
 .svc-list li::before{content:"";position:absolute;left:0;top:.72em;width:5px;height:5px;border:1px solid var(--gold);transform:rotate(45deg);}
@@ -741,6 +760,9 @@ body.lb-open{overflow:hidden;}
   .strip-in{grid-template-columns:1fr;padding:0 var(--pad);}
   .strip-item{flex-direction:row;align-items:center;text-align:left;gap:16px;padding:14px 2px;border-left:0;border-top:1px solid var(--line-soft);}
   .strip-item:first-child{border-top:0;}
+  .strip-item.is-primary{border:1px solid var(--gold);margin:6px 0 4px;}
+  .strip-item.is-primary::before{top:-1px;}
+  .strip-badge{top:12px;right:12px;font-size:9.5px;letter-spacing:.1em;}
   .strip-ico{width:42px;height:42px;margin:0;padding:8px;border:1px solid var(--line);background:var(--paper);flex:none;}
   .strip-num{display:none;}
   .strip-item h3{font-size:17.5px;}
@@ -1007,6 +1029,9 @@ body.lb-open{overflow:hidden;}
   .strip-item{flex-direction:row;align-items:center;text-align:left;gap:8px;padding:11px 6px;border-top:1px solid var(--line-soft);border-left:0;}
   .strip-item:nth-child(-n+2){border-top:0;}
   .strip-item:nth-child(odd){border-right:1px solid var(--line-soft);}
+  .strip-item.is-primary{grid-column:1 / -1;border:1px solid var(--gold);padding:14px 10px;margin:6px 0;}
+  .strip-item.is-primary + .strip-item{border-top:0;}
+  .strip-badge{top:10px;right:10px;}
   .strip-item .strip-ico{width:30px;height:30px;padding:5px;}
   .strip-item h3{font-size:13.5px;line-height:1.28;letter-spacing:-.01em;}
   .strip-item p{display:none;}
